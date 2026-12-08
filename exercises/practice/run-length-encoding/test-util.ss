@@ -20,6 +20,12 @@
                (if (not (irritants-condition? e)) '()
                    (condition-irritants e))))))
 
+;; Tells the test runner that a test checks a top-level value, such as
+;; (define expected-bake-time 60), rather than calling a procedure, so that
+;; it shows the test's code without a call.
+(define (top-level-value solution)
+  (if (procedure? solution) '() '((top-level-value . #t))))
+
 (define (test-success description success-predicate
                       procedure input expected code)
   (call/cc
@@ -36,7 +42,8 @@
                       (input . ,input)
                       (expected . ,expected)
                       (actual . ,(process-condition e))
-                      (stdout . ,(get-output-string out)))))
+                      (stdout . ,(get-output-string out))
+                      ,@(top-level-value procedure))))
              (lambda ()
                (let ([result (parameterize ([current-output-port out])
                                (test-run-solution procedure input))])
@@ -45,7 +52,8 @@
                  `(pass
                    (description . ,description)
                    (code . ,code)
-                   (stdout . ,(get-output-string out)))))))
+                   (stdout . ,(get-output-string out))
+                   ,@(top-level-value procedure))))))
          (lambda () (close-output-port out)))))))
 
 (define (test-error description procedure input code)
@@ -126,6 +134,31 @@
   (for-each (lambda (suite) (apply test suite query)) suites))
 
 (define (run-with-cli solution suites)
+  (run-cli solution suites #f))
+
+;; For concept exercises, whose suites are their tasks, in task order.
+;; With --docker, each result also gets the number of its task, as
+;; (task_id . n), counting the suites from 1.
+(define (run-tasks-with-cli solution suites)
+  (run-cli solution suites #t))
+
+;; Run every suite for --docker, and return all the results, in order.
+;; let* runs the suites in order, since R6RS doesn't fix the order in
+;; which the arguments of append are evaluated.
+(define (run-docker-suites suites tasks?)
+  (let loop ((suites suites) (task-id 1))
+    (if (null? suites)
+        '()
+        (let* ((results (map run-test (car suites)))
+               (rest (loop (cdr suites) (+ task-id 1))))
+          (append (if tasks?
+                      (map (lambda (result)
+                             (append result `((task_id . ,task-id))))
+                           results)
+                      results)
+                  rest)))))
+
+(define (run-cli solution suites tasks?)
   (let ((args (command-line)))
     (cond
      ;; Normal execution.  This is the default behavior used by students
@@ -156,8 +189,6 @@
                 (lambda ()
                   (load solution)
                   `((status . ok)
-                    ,@(fold-left (lambda (results suite)
-                                   (append results (map run-test suite)))
-                                 '()  suites))))))))]
+                    ,@(run-docker-suites suites tasks?))))))))]
      ;; You can pass the name of a file to load instead of the "expected" solution filename.
      [else (load (cadr args)) (tests suites 'input 'expected 'actual)])))
