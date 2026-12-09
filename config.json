@@ -818,6 +818,11 @@
       "name": "Booleans"
     },
     {
+      "uuid": "d1c5a070-488d-4893-a795-fa98be3e96d1",
+      "slug": "numbers",
+      "name": "Numbers"
+    },
+    {
       "uuid": "a14bfe1f-c313-4db3-8b37-21f6bac9a79c",
       "slug": "conditionals",
       "name": "Conditionals"
