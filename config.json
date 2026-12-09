@@ -836,6 +836,11 @@
       "uuid": "60004e7a-7939-423f-aa2d-633cbb594669",
       "slug": "recursion",
       "name": "Recursion"
+    },
+    {
+      "uuid": "0da4b6e3-ba6e-4b78-b8cc-8a9d4baac8c9",
+      "slug": "strings",
+      "name": "Strings"
     }
   ],
   "key_features": [

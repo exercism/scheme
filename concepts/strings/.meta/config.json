@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "Strings: literals and escapes, length and substrings, joining and comparing strings, changing case, and converting between numbers and strings."
+}
