@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://www.scheme.com/tspl4/control.html#./control:h3",
+    "description": "The Scheme Programming Language, section 5.3: Conditionals"
+  },
+  {
+    "url": "https://www.gnu.org/software/guile/manual/html_node/Conditionals.html",
+    "description": "Conditionals in the Guile manual"
+  },
+  {
+    "url": "https://www.r6rs.org/final/html/r6rs/r6rs-Z-H-14.html#node_sec_11.4.3",
+    "description": "R6RS: if"
+  }
+]

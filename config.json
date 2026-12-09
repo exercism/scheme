@@ -816,6 +816,11 @@
       "uuid": "2b18d6cc-8854-4517-bae6-6b2a83720c12",
       "slug": "booleans",
       "name": "Booleans"
+    },
+    {
+      "uuid": "a14bfe1f-c313-4db3-8b37-21f6bac9a79c",
+      "slug": "conditionals",
+      "name": "Conditionals"
     }
   ],
   "key_features": [
