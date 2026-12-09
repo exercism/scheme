@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "Pairs and lists: building them with cons, list and quote, taking them apart with car and cdr, and the standard list procedures."
+}
