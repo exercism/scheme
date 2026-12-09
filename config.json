@@ -841,6 +841,11 @@
       "uuid": "0da4b6e3-ba6e-4b78-b8cc-8a9d4baac8c9",
       "slug": "strings",
       "name": "Strings"
+    },
+    {
+      "uuid": "c19915b3-bc9b-47eb-b120-2525957fe20e",
+      "slug": "symbols",
+      "name": "Symbols"
     }
   ],
   "key_features": [
