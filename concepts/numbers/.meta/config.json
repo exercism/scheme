@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "Exact and inexact numbers in Scheme, converting between them, rounding, and integer division with div and mod."
+}
