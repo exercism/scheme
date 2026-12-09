@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "Characters: literals such as #\\a and #\\space, comparing, testing and changing characters, code points, and converting between strings and lists of characters."
+}
