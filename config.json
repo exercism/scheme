@@ -811,6 +811,11 @@
       "uuid": "ecd9672f-2eeb-48ba-ad21-b659c1e9e558",
       "slug": "basics",
       "name": "Basics"
+    },
+    {
+      "uuid": "2b18d6cc-8854-4517-bae6-6b2a83720c12",
+      "slug": "booleans",
+      "name": "Booleans"
     }
   ],
   "key_features": [
