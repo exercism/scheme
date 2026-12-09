@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "Symbols are names used as values: quoting with ' and quote, comparing symbols with eq?, and converting between symbols and strings."
+}
