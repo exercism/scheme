@@ -806,6 +806,13 @@
       }
     ]
   },
+  "concepts": [
+    {
+      "uuid": "ecd9672f-2eeb-48ba-ad21-b659c1e9e558",
+      "slug": "basics",
+      "name": "Basics"
+    }
+  ],
   "key_features": [
     {
       "title": "Compact",
