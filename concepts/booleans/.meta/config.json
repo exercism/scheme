@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "The booleans #t and #f, combining them with not, and and or, and the rule that only #f counts as false."
+}
