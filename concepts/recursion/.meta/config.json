@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "Recursive procedures: base cases, recursive cases, recursing over a list, and building a new list with cons on the way back."
+}
