@@ -1,8 +1,9 @@
 #!/usr/bin/env bash
 
 # Synopsis:
-# Verify that each example solution passes the tests.
-# By default this runs all non-deprecated practice exercises.
+# Verify that each reference solution passes the tests:
+# .meta/exemplar.scm for concept exercises, .meta/example.scm for practice exercises.
+# By default this runs all non-deprecated concept and practice exercises.
 #
 # Options:
 #   -e, --exercise <slug>   Verify only the given exercise.
@@ -52,33 +53,45 @@ verify_test_output() {
 }
 
 if [[ -n "${exercise_slug}" ]]; then
-    if [[ ! -d "exercises/practice/${exercise_slug}" ]]; then
+    active_exercises=()
+    for kind in concept practice; do
+        [[ -d "exercises/${kind}/${exercise_slug}" ]] && active_exercises+=("${kind}/${exercise_slug}")
+    done
+    if [[ ${#active_exercises[@]} -eq 0 ]]; then
         echo "No such exercise: ${exercise_slug}" >&2
         exit 1
     fi
-    active_exercises=("${exercise_slug}")
 else
-    # Fetch non-deprecated exercises.
+    # Fetch non-deprecated exercises, as <kind>/<slug>.
     mapfile -t active_exercises < <(
-        jq -r '.exercises.practice[] | select(.status != "deprecated") | .slug' config.json
+        jq -r '.exercises | to_entries[] | .key as $kind | .value[]
+               | select(.status != "deprecated") | "\($kind)/\(.slug)"' config.json
     )
 fi
 
+reference_solution() {
+    case "$1" in
+        concept/*) echo .meta/exemplar.scm ;;
+        *) echo .meta/example.scm ;;
+    esac
+}
+
 for exercise in "${active_exercises[@]}"; do
-    target_dir="exercises/practice/${exercise}"
+    target_dir="exercises/${exercise}"
+    reference="$(reference_solution "${exercise}")"
     [[ -d "${target_dir}" ]] || continue
 
     echo "Verifying ${target_dir}..."
     if "${validate_output}"; then
         (
             cd "${target_dir}"
-            solution_file="${exercise}.scm"
+            solution_file="${exercise#*/}.scm"
             backup_file="$(mktemp)"
             output_file="$(mktemp)"
             error_file="$(mktemp)"
             trap 'cp "${backup_file}" "${solution_file}"; rm -f "${backup_file}" "${output_file}" "${error_file}"' EXIT
             cp "${solution_file}" "${backup_file}"
-            cp .meta/example.scm "${solution_file}"
+            cp "${reference}" "${solution_file}"
             if ! GUILE_AUTO_COMPILE=0 make --silent guile solution=--docker > "${output_file}" 2> "${error_file}"; then
                 cat "${error_file}" >&2
                 exit 1
@@ -89,6 +102,6 @@ for exercise in "${active_exercises[@]}"; do
             fi
         )
     else
-        make -C "${target_dir}" guile solution=.meta/example.scm
+        make -C "${target_dir}" guile solution="${reference}"
     fi
 done
