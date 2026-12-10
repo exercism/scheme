@@ -68,6 +68,18 @@
           "booleans"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "cars-assemble",
+        "name": "Cars, Assemble!",
+        "uuid": "377bb5b4-d392-4408-b2c1-22befe3f4aed",
+        "concepts": [
+          "conditionals"
+        ],
+        "prerequisites": [
+          "booleans"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
