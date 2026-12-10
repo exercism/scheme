@@ -1,0 +1,21 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "port-palermo.scm"
+    ],
+    "test": [
+      "test.scm",
+      "test-util.ss"
+    ],
+    "exemplar": [
+      ".meta/exemplar.scm"
+    ]
+  },
+  "forked_from": [
+    "ruby/port-palermo"
+  ],
+  "blurb": "Learn about symbols by keeping track of the ships in the port of Palermo."
+}
