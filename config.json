@@ -231,6 +231,20 @@
           "higher-order-procedures"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "key-comparison",
+        "name": "Key Comparison",
+        "uuid": "287c4df6-b16a-4540-8d84-c0746182206d",
+        "concepts": [
+          "equality"
+        ],
+        "prerequisites": [
+          "chars",
+          "symbols",
+          "vectors"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1085,6 +1099,11 @@
       "uuid": "cdd59084-dce8-4bfb-b1e5-d3fecf10c7fc",
       "slug": "vectors",
       "name": "Vectors"
+    },
+    {
+      "uuid": "a78c2b9a-340d-41ff-b164-a8f3c3f36e90",
+      "slug": "equality",
+      "name": "Equality"
     }
   ],
   "key_features": [

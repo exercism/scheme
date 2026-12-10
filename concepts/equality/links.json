@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://www.r6rs.org/final/html/r6rs/r6rs-Z-H-14.html#node_sec_11.5",
+    "description": "Equivalence predicates in R6RS: eq?, eqv? and equal?"
+  },
+  {
+    "url": "https://www.scheme.com/tspl4/objects.html#./objects:h2",
+    "description": "The Scheme Programming Language, section 6.2: Generic Equivalence and Type Predicates"
+  },
+  {
+    "url": "https://www.gnu.org/software/guile/manual/html_node/Equality.html",
+    "description": "Equality in the Guile manual"
+  }
+]
