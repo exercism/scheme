@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "R6RS hash tables map keys to values with fast lookups, and are changed in place with procedures such as hashtable-set!, hashtable-update! and hashtable-delete!."
+}
