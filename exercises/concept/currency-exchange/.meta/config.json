@@ -1,0 +1,22 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "currency-exchange.scm"
+    ],
+    "test": [
+      "test.scm",
+      "test-util.ss"
+    ],
+    "exemplar": [
+      ".meta/exemplar.scm"
+    ]
+  },
+  "forked_from": [
+    "julia/currency-exchange"
+  ],
+  "icon": "hyperia-forex",
+  "blurb": "Learn about exact and inexact numbers by solving Chandler's currency exchange conundrums."
+}
