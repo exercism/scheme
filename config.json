@@ -142,6 +142,18 @@
           "recursion"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "marios-marvellous-lasagna",
+        "name": "Mario's Marvellous Lasagna",
+        "uuid": "e5673cad-4b4f-4569-99a3-13742dbd57e9",
+        "concepts": [
+          "let"
+        ],
+        "prerequisites": [
+          "numbers"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -961,6 +973,11 @@
       "uuid": "23050080-6b29-4a2f-8bd9-1c028e5fd6ec",
       "slug": "chars",
       "name": "Chars"
+    },
+    {
+      "uuid": "581e9329-412d-4ee5-a151-07ce792f8a2f",
+      "slug": "let",
+      "name": "Let"
     }
   ],
   "key_features": [

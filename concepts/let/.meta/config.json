@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "Local names with let, let* and internal define, and the scope in which each name exists."
+}

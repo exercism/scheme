@@ -1,0 +1,21 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "marios-marvellous-lasagna.scm"
+    ],
+    "test": [
+      "test.scm",
+      "test-util.ss"
+    ],
+    "exemplar": [
+      ".meta/exemplar.scm"
+    ]
+  },
+  "forked_from": [
+    "elm/marios-marvellous-lasagna"
+  ],
+  "blurb": "Learn about local names with let, let* and internal define by cooking a lasagna from a new cookbook."
+}
