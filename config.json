@@ -205,6 +205,18 @@
           "higher-order-procedures"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "high-score-board",
+        "name": "High Score Board",
+        "uuid": "934bd2b4-3615-4baf-a5d9-a1b450c53e62",
+        "concepts": [
+          "hash-tables"
+        ],
+        "prerequisites": [
+          "association-lists"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1049,6 +1061,11 @@
       "uuid": "aa145d5b-aec9-4be3-994a-0975637a74ff",
       "slug": "association-lists",
       "name": "Association Lists"
+    },
+    {
+      "uuid": "89a4a6cc-aa1f-4149-811a-b05e2755e99c",
+      "slug": "hash-tables",
+      "name": "Hash Tables"
     }
   ],
   "key_features": [
