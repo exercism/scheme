@@ -192,6 +192,19 @@
           "let"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "inventory-management",
+        "name": "Inventory Management",
+        "uuid": "1efdf79e-7f27-42e8-85a9-f9bb26b1d6e7",
+        "concepts": [
+          "association-lists"
+        ],
+        "prerequisites": [
+          "symbols",
+          "higher-order-procedures"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1031,6 +1044,11 @@
       "uuid": "e0ceac11-142a-433b-b791-233a2bbdb17a",
       "slug": "tail-recursion",
       "name": "Tail Recursion"
+    },
+    {
+      "uuid": "aa145d5b-aec9-4be3-994a-0975637a74ff",
+      "slug": "association-lists",
+      "name": "Association Lists"
     }
   ],
   "key_features": [

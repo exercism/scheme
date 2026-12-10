@@ -1,0 +1,32 @@
+(import (rnrs))
+
+(define (create-inventory items)
+  (add-items '() items))
+
+(define (add-items inventory items)
+  (define (add-item inventory item)
+    (if (assq item inventory)
+        (map (lambda (entry)
+               (if (eq? (car entry) item)
+                   (cons item (+ (cdr entry) 1))
+                   entry))
+             inventory)
+        (cons (cons item 1) inventory)))
+  (fold-left add-item inventory items))
+
+(define (decrement-items inventory items)
+  (define (decrement-item inventory item)
+    (map (lambda (entry)
+           (if (eq? (car entry) item)
+               (cons item (max 0 (- (cdr entry) 1)))
+               entry))
+         inventory))
+  (fold-left decrement-item inventory items))
+
+(define (remove-item inventory item)
+  (filter (lambda (entry) (not (eq? (car entry) item)))
+          inventory))
+
+(define (list-inventory inventory)
+  (filter (lambda (entry) (> (cdr entry) 0))
+          inventory))
