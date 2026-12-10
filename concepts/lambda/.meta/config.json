@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "Anonymous procedures with lambda: procedures as values, procedures that take and return procedures, and closures that remember where they were made."
+}
