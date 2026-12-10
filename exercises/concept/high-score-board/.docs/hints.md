@@ -9,6 +9,7 @@
 
 - The keys are strings, so the table must compare keys by their contents.
 - Which of the procedures that make a hash table lets you choose how keys are compared?
+- Chez Scheme also has `make-equal-hashtable`, but do not use it here: Guile does not have it, so your solution would fail on the website.
 
 ## 2. Add a player
 
