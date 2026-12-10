@@ -1,0 +1,21 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "coordinate-transformation.scm"
+    ],
+    "test": [
+      "test.scm",
+      "test-util.ss"
+    ],
+    "exemplar": [
+      ".meta/exemplar.scm"
+    ]
+  },
+  "forked_from": [
+    "clojure/coordinate-transformation"
+  ],
+  "blurb": "Learn about lambda and closures by building procedures that move and scale points on a canvas."
+}

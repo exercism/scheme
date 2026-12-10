@@ -154,6 +154,19 @@
           "numbers"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "coordinate-transformation",
+        "name": "Coordinate Transformation",
+        "uuid": "ecd0fb4f-3243-4bde-b979-6a65fc24be3c",
+        "concepts": [
+          "lambda"
+        ],
+        "prerequisites": [
+          "let",
+          "lists"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -978,6 +991,11 @@
       "uuid": "581e9329-412d-4ee5-a151-07ce792f8a2f",
       "slug": "let",
       "name": "Let"
+    },
+    {
+      "uuid": "2e85a65f-7f53-4bff-90ac-83035c66d377",
+      "slug": "lambda",
+      "name": "Lambda"
     }
   ],
   "key_features": [
