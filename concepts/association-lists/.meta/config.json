@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "Association lists map keys to values with a list of pairs: look keys up with assq, assv and assoc, and update an alist by building a new one."
+}

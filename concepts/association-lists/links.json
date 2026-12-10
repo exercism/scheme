@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://www.r6rs.org/final/html/r6rs-lib/r6rs-lib-Z-H-4.html#node_chap_3",
+    "description": "List utilities in the R6RS libraries, including assq, assv and assoc"
+  },
+  {
+    "url": "https://www.scheme.com/tspl4/objects.html#./objects:h3",
+    "description": "The Scheme Programming Language, section 6.3: Lists and Pairs"
+  },
+  {
+    "url": "https://www.gnu.org/software/guile/manual/html_node/Association-Lists.html",
+    "description": "Association Lists in the Guile manual"
+  }
+]
