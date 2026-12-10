@@ -1,0 +1,36 @@
+# Design
+
+## Goal
+
+Teach the `lists` concept: making lists, and the basic procedures to build them up, take them apart and query them.
+
+## Learning objectives
+
+- Write the empty list `'()` and a quoted list literal, or build a list with `list`.
+- Add an element to the front of a list with `cons`, and know that the original list is unchanged.
+- Take a list apart with `car` and `cdr`.
+- Use `length`, `reverse` and `member`.
+- Know that `member` returns part of the list or `#f`, and use its result as the test of an `if`.
+
+## Out of scope
+
+- Pairs that are not lists, and dotted-pair notation.
+- `append`, `list-ref`, `cadr` and friends, `pair?` and `list?`, which are in `about.md` only.
+- `null?`, which the introduction teaches but no task needs.
+- Recursion over lists, which comes in `recursion`.
+- Comparing strings or other values directly, which comes in `equality`.
+
+## Concepts
+
+- `lists`: making lists, `cons`, `car`, `cdr`, `length`, `reverse` and `member`.
+
+## Prerequisites
+
+- `conditionals`: `if`, for task 8, and through it `booleans`.
+
+## Notes for maintainers
+
+- Adapted from the Elm and Clojure exercises, which differ.
+  Elm's "exciting list" task is left out, because it needs string comparison.
+- Each language is a string, used only as a value: no string procedures are needed.
+- Task 8 is tested with `eq?`, so `learning?` must return `#t` or `#f`, not the tail of the list that `member` returns.
