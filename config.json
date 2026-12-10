@@ -92,6 +92,18 @@
           "conditionals"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "bird-count",
+        "name": "Bird Count",
+        "uuid": "2cf6dc74-77c5-4ba6-8d40-c37b05a3a9f9",
+        "concepts": [
+          "recursion"
+        ],
+        "prerequisites": [
+          "lists"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
