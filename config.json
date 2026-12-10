@@ -179,6 +179,19 @@
           "lambda"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "pipers-pie",
+        "name": "Piper's Pie",
+        "uuid": "513fe97d-e080-4d3e-88ff-bda60d5fd5c2",
+        "concepts": [
+          "tail-recursion"
+        ],
+        "prerequisites": [
+          "recursion",
+          "let"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1013,6 +1026,11 @@
       "uuid": "eae1b3da-e565-45b4-a410-29c63308ad50",
       "slug": "higher-order-procedures",
       "name": "Higher-Order Procedures"
+    },
+    {
+      "uuid": "e0ceac11-142a-433b-b791-233a2bbdb17a",
+      "slug": "tail-recursion",
+      "name": "Tail Recursion"
     }
   ],
   "key_features": [

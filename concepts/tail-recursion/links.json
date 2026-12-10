@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://www.r6rs.org/final/html/r6rs/r6rs-Z-H-8.html#node_sec_5.11",
+    "description": "Proper tail recursion in R6RS"
+  },
+  {
+    "url": "https://www.scheme.com/tspl4/further.html#./further:h2",
+    "description": "The Scheme Programming Language, section 3.2: More Recursion"
+  },
+  {
+    "url": "https://en.wikipedia.org/wiki/Tail_call",
+    "description": "Tail calls on Wikipedia"
+  }
+]

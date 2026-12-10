@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "Tail calls, which Scheme runs without using more memory: accumulators, named let and do turn a recursion into a loop."
+}
