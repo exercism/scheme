@@ -15,7 +15,7 @@ Teach the `lambda` concept: making procedures with `lambda`, returning them from
 
 - Mutation, such as `set!`, so Clojure's task 4, which memoizes a transformation, is replaced.
 - Procedures with any number of arguments, and `apply`.
-- Higher-order procedures from the standard library, such as `map`, which come in `higher-order-functions`.
+- Higher-order procedures from the standard library, such as `map`, which come in `higher-order-procedures`.
 
 ## Concepts
 
