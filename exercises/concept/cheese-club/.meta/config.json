@@ -1,0 +1,21 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "cheese-club.scm"
+    ],
+    "test": [
+      "test.scm",
+      "test-util.ss"
+    ],
+    "exemplar": [
+      ".meta/exemplar.scm"
+    ]
+  },
+  "forked_from": [
+    "julia/cheese-club"
+  ],
+  "blurb": "Learn about higher-order procedures by wrangling the ratings of a cheese club's most emphatic customers."
+}

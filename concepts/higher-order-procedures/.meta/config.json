@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "Built-in higher-order procedures that work through a list: map, for-each, filter, partition, find, for-all, exists, fold-left, fold-right and apply."
+}

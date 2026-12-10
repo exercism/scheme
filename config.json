@@ -167,6 +167,18 @@
           "lists"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "cheese-club",
+        "name": "Cheese Club",
+        "uuid": "87d5d6df-7a3d-43ad-a16a-3e21d8b0349d",
+        "concepts": [
+          "higher-order-procedures"
+        ],
+        "prerequisites": [
+          "lambda"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -996,6 +1008,11 @@
       "uuid": "2e85a65f-7f53-4bff-90ac-83035c66d377",
       "slug": "lambda",
       "name": "Lambda"
+    },
+    {
+      "uuid": "eae1b3da-e565-45b4-a410-29c63308ad50",
+      "slug": "higher-order-procedures",
+      "name": "Higher-Order Procedures"
     }
   ],
   "key_features": [

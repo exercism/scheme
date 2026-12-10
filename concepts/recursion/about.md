@@ -110,7 +110,7 @@ Here, `even?` tests whether a number is even:
 ```
 
 Procedures like these, which transform or filter every element of a list, are very common.
-Scheme has general versions of them, which come in the [Higher-Order Functions concept][concept-higher-order-functions].
+Scheme has general versions of them, which come in the [Higher-Order Procedures concept][concept-higher-order-procedures].
 
 ## Recursion over numbers
 
@@ -173,5 +173,5 @@ The [Tail Recursion concept][concept-tail-recursion] shows how to write loops th
 [wiki-call-stack]: https://en.wikipedia.org/wiki/Call_stack
 [web-tspl-recursion]: https://www.scheme.com/tspl4/start.html#./start:h8
 [web-sicp-recursion]: https://mitp-content-server.mit.edu/books/content/sectbyfn/books_pres_0/6515/sicp.zip/full-text/book/book-Z-H-11.html#%_sec_1.2.1
-[concept-higher-order-functions]: https://exercism.org/tracks/scheme/concepts/higher-order-functions
+[concept-higher-order-procedures]: https://exercism.org/tracks/scheme/concepts/higher-order-procedures
 [concept-tail-recursion]: https://exercism.org/tracks/scheme/concepts/tail-recursion

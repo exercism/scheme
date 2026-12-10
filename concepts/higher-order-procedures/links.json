@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://www.r6rs.org/final/html/r6rs-lib/r6rs-lib-Z-H-4.html#node_chap_3",
+    "description": "List utilities in the R6RS libraries: filter, partition, find, for-all, exists and the folds"
+  },
+  {
+    "url": "https://www.scheme.com/tspl4/control.html#./control:h5",
+    "description": "The Scheme Programming Language, section 5.5: Mapping and Folding"
+  },
+  {
+    "url": "https://en.wikipedia.org/wiki/Higher-order_function",
+    "description": "Higher-order functions on Wikipedia"
+  }
+]
