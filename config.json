@@ -56,6 +56,18 @@
           "basics"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "currency-exchange",
+        "name": "Currency Exchange",
+        "uuid": "63e517c0-7fc4-4fbe-8cd9-200cefc9a22c",
+        "concepts": [
+          "numbers"
+        ],
+        "prerequisites": [
+          "booleans"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
