@@ -846,6 +846,11 @@
       "uuid": "c19915b3-bc9b-47eb-b120-2525957fe20e",
       "slug": "symbols",
       "name": "Symbols"
+    },
+    {
+      "uuid": "23050080-6b29-4a2f-8bd9-1c028e5fd6ec",
+      "slug": "chars",
+      "name": "Chars"
     }
   ],
   "key_features": [
