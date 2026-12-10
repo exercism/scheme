@@ -1,0 +1,22 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "tracks-on-tracks-on-tracks.scm"
+    ],
+    "test": [
+      "test.scm",
+      "test-util.ss"
+    ],
+    "exemplar": [
+      ".meta/exemplar.scm"
+    ]
+  },
+  "forked_from": [
+    "elm/tracks-on-tracks-on-tracks",
+    "clojure/tracks-on-tracks-on-tracks"
+  ],
+  "blurb": "Learn about lists by keeping track of the programming languages you want to learn on Exercism."
+}

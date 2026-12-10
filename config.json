@@ -80,6 +80,18 @@
           "booleans"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "tracks-on-tracks-on-tracks",
+        "name": "Tracks on Tracks on Tracks",
+        "uuid": "e085f2ff-e0a0-43ab-a1f2-d18a921c7bd3",
+        "concepts": [
+          "lists"
+        ],
+        "prerequisites": [
+          "conditionals"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
