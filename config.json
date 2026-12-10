@@ -116,6 +116,19 @@
           "conditionals"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "port-palermo",
+        "name": "Port of Palermo",
+        "uuid": "5022104b-b2d7-4652-824d-d1d060ab0729",
+        "concepts": [
+          "symbols"
+        ],
+        "prerequisites": [
+          "lists",
+          "strings"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
