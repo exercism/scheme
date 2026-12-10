@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "Scheme's equality predicates: eq? for the same object, eqv? for the same simple value, equal? for the same contents, and =, char=? and string=? for one type of value."
+}
