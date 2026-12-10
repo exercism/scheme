@@ -1,0 +1,21 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "elyses-enchantments.scm"
+    ],
+    "test": [
+      "test.scm",
+      "test-util.ss"
+    ],
+    "exemplar": [
+      ".meta/exemplar.scm"
+    ]
+  },
+  "forked_from": [
+    "julia/elyses-enchantments"
+  ],
+  "blurb": "Learn about vectors by helping Elyse, a magician-to-be, with her card tricks."
+}

@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "Vectors hold a fixed number of values that can be reached by index in constant time, and changed in place with vector-set!."
+}

@@ -217,6 +217,20 @@
           "association-lists"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "elyses-enchantments",
+        "name": "Elyse's Enchantments",
+        "uuid": "12c829a0-19d3-446c-9d30-6b01edca6c88",
+        "concepts": [
+          "vectors"
+        ],
+        "prerequisites": [
+          "lists",
+          "tail-recursion",
+          "higher-order-procedures"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1066,6 +1080,11 @@
       "uuid": "89a4a6cc-aa1f-4149-811a-b05e2755e99c",
       "slug": "hash-tables",
       "name": "Hash Tables"
+    },
+    {
+      "uuid": "cdd59084-dce8-4bfb-b1e5-d3fecf10c7fc",
+      "slug": "vectors",
+      "name": "Vectors"
     }
   ],
   "key_features": [

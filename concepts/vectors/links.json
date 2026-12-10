@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://www.r6rs.org/final/html/r6rs/r6rs-Z-H-14.html#node_sec_11.13",
+    "description": "Vectors in R6RS"
+  },
+  {
+    "url": "https://www.scheme.com/tspl4/objects.html#./objects:h9",
+    "description": "The Scheme Programming Language, section 6.9: Vectors"
+  },
+  {
+    "url": "https://www.gnu.org/software/guile/manual/html_node/Vectors.html",
+    "description": "Vectors in the Guile manual"
+  }
+]
