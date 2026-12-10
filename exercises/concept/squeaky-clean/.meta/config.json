@@ -1,0 +1,21 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "squeaky-clean.scm"
+    ],
+    "test": [
+      "test.scm",
+      "test-util.ss"
+    ],
+    "exemplar": [
+      ".meta/exemplar.scm"
+    ]
+  },
+  "forked_from": [
+    "julia/squeaky-clean"
+  ],
+  "blurb": "Learn about characters by cleaning up badly named identifiers."
+}
