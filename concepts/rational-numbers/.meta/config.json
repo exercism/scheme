@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "Scheme's exact fractions: precise arithmetic, numerator and denominator, converting with exact and inexact, and finding simple fractions with rationalize."
+}

@@ -1,0 +1,21 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "problematic-probabilities.scm"
+    ],
+    "test": [
+      "test.scm",
+      "test-util.ss"
+    ],
+    "exemplar": [
+      ".meta/exemplar.scm"
+    ]
+  },
+  "forked_from": [
+    "julia/problematic-probabilities"
+  ],
+  "blurb": "Learn about rational numbers by checking whether floating-point rounding has changed the results of some studies."
+}
