@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "Raise exceptions with error, assertion-violation, assert and raise, handle them with guard, and read the who, message and irritants of a condition."
+}
