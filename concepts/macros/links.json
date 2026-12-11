@@ -1,0 +1,18 @@
+[
+  {
+    "url": "https://www.r6rs.org/final/html/r6rs/r6rs-Z-H-14.html#node_sec_11.19",
+    "description": "R6RS: macro transformers, including syntax-rules"
+  },
+  {
+    "url": "https://www.scheme.com/tspl4/syntax.html",
+    "description": "The Scheme Programming Language: Syntactic Extension"
+  },
+  {
+    "url": "https://www.gnu.org/software/guile/manual/html_node/Syntax-Rules.html",
+    "description": "Guile manual: Syntax Rules"
+  },
+  {
+    "url": "https://en.wikipedia.org/wiki/Hygienic_macro",
+    "description": "Wikipedia: Hygienic macro"
+  }
+]
