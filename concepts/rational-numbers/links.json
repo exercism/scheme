@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://www.r6rs.org/final/html/r6rs/r6rs-Z-H-6.html#node_sec_3.2",
+    "description": "Exactness in R6RS"
+  },
+  {
+    "url": "https://www.scheme.com/tspl4/objects.html#./objects:h4",
+    "description": "The Scheme Programming Language, section 6.4: Numbers"
+  },
+  {
+    "url": "https://www.gnu.org/software/guile/manual/html_node/Reals-and-Rationals.html",
+    "description": "Reals and rationals in the Guile manual"
+  }
+]

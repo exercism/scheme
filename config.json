@@ -271,6 +271,19 @@
           "let"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "problematic-probabilities",
+        "name": "Problematic Probabilities",
+        "uuid": "3c9fcbb3-406f-45f2-8133-e743ffdaae80",
+        "concepts": [
+          "rational-numbers"
+        ],
+        "prerequisites": [
+          "numbers",
+          "higher-order-procedures"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1140,6 +1153,11 @@
       "uuid": "6a0d778a-81df-415e-9a79-1b42f5adaebe",
       "slug": "errors",
       "name": "Errors"
+    },
+    {
+      "uuid": "bda9bca6-3b30-4fce-aa4e-ade13ba73c9c",
+      "slug": "rational-numbers",
+      "name": "Rational Numbers"
     }
   ],
   "key_features": [
