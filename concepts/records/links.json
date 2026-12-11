@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://www.r6rs.org/final/html/r6rs-lib/r6rs-lib-Z-H-7.html#node_sec_6.2",
+    "description": "The define-record-type syntax in the R6RS libraries"
+  },
+  {
+    "url": "https://www.scheme.com/tspl4/records.html",
+    "description": "The Scheme Programming Language, chapter 9: Records"
+  },
+  {
+    "url": "https://www.gnu.org/software/guile/manual/html_node/rnrs-records-syntactic.html",
+    "description": "R6RS records in the Guile manual"
+  }
+]
