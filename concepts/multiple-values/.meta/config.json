@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "Return several values from a procedure with values, and receive them with let-values, let*-values or call-with-values."
+}
