@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://www.r6rs.org/final/html/r6rs/r6rs-Z-H-14.html#node_sec_11.14",
+    "description": "Errors and violations in R6RS: error, assertion-violation and assert"
+  },
+  {
+    "url": "https://www.r6rs.org/final/html/r6rs-lib/r6rs-lib-Z-H-8.html#node_chap_7",
+    "description": "Exceptions and conditions in the R6RS libraries"
+  },
+  {
+    "url": "https://www.scheme.com/tspl4/exceptions.html",
+    "description": "The Scheme Programming Language, chapter 11: Exceptions and Conditions"
+  }
+]

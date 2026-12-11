@@ -258,6 +258,19 @@
           "conditionals"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "factory-sensors",
+        "name": "Factory Sensors",
+        "uuid": "6d2499aa-1037-4298-86b6-8429722c6ffb",
+        "concepts": [
+          "errors"
+        ],
+        "prerequisites": [
+          "records",
+          "let"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1122,6 +1135,11 @@
       "uuid": "4fb25eab-b0f0-4ac5-9c76-9e8585baf366",
       "slug": "records",
       "name": "Records"
+    },
+    {
+      "uuid": "6a0d778a-81df-415e-9a79-1b42f5adaebe",
+      "slug": "errors",
+      "name": "Errors"
     }
   ],
   "key_features": [
