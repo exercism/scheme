@@ -298,6 +298,19 @@
           "association-lists"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "secrets",
+        "name": "Secrets",
+        "uuid": "e6e7c4c9-d1b7-4cd3-a0c5-a61de61bac3c",
+        "concepts": [
+          "bitwise-operations"
+        ],
+        "prerequisites": [
+          "numbers",
+          "conditionals"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1177,6 +1190,11 @@
       "uuid": "2f9bf688-d8e6-4a1d-b34b-0b2b4f8a97c6",
       "slug": "sorting",
       "name": "Sorting"
+    },
+    {
+      "uuid": "0f72a417-04e5-43c5-ae8d-3a762d05ae69",
+      "slug": "bitwise-operations",
+      "name": "Bitwise Operations"
     }
   ],
   "key_features": [
