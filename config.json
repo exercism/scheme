@@ -311,6 +311,19 @@
           "conditionals"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "reporting-for-duty",
+        "name": "Reporting for Duty",
+        "uuid": "12ed52ac-0537-4603-8c8a-e90f550deacf",
+        "concepts": [
+          "string-ports"
+        ],
+        "prerequisites": [
+          "strings",
+          "higher-order-procedures"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1205,6 +1218,11 @@
       "uuid": "2ead33ab-8943-4277-ba30-c5681f8849c4",
       "slug": "quasiquote",
       "name": "Quasiquote"
+    },
+    {
+      "uuid": "6ede04b4-45c4-4c97-a848-80b388c25599",
+      "slug": "string-ports",
+      "name": "String Ports"
     }
   ],
   "key_features": [
