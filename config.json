@@ -245,6 +245,19 @@
           "vectors"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "bandwagoner",
+        "name": "Bandwagoner",
+        "uuid": "5a6abd84-8e52-4807-a399-a254ccf260fd",
+        "concepts": [
+          "records"
+        ],
+        "prerequisites": [
+          "symbols",
+          "conditionals"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1104,6 +1117,11 @@
       "uuid": "a78c2b9a-340d-41ff-b164-a8f3c3f36e90",
       "slug": "equality",
       "name": "Equality"
+    },
+    {
+      "uuid": "4fb25eab-b0f0-4ac5-9c76-9e8585baf366",
+      "slug": "records",
+      "name": "Records"
     }
   ],
   "key_features": [

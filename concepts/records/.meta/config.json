@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "Records group named fields into a new type: define-record-type makes the constructor, predicate and accessors, and mutable fields get mutators."
+}
