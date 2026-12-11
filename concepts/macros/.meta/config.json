@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "Extend the language with define-syntax and syntax-rules: patterns, templates, ellipses, literals, recursive macros and hygiene."
+}

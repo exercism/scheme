@@ -324,6 +324,19 @@
           "higher-order-procedures"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "signal-stencils",
+        "name": "Signal Stencils",
+        "uuid": "f9e844b1-85cf-456a-b68a-62f8d5c4f0a8",
+        "concepts": [
+          "macros"
+        ],
+        "prerequisites": [
+          "lambda",
+          "symbols"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1223,6 +1236,11 @@
       "uuid": "6ede04b4-45c4-4c97-a848-80b388c25599",
       "slug": "string-ports",
       "name": "String Ports"
+    },
+    {
+      "uuid": "a0d6ea74-0673-48ad-b73a-d7365d2c1614",
+      "slug": "macros",
+      "name": "Macros"
     }
   ],
   "key_features": [
