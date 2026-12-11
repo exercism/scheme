@@ -1200,6 +1200,11 @@
       "uuid": "0f72a417-04e5-43c5-ae8d-3a762d05ae69",
       "slug": "bitwise-operations",
       "name": "Bitwise Operations"
+    },
+    {
+      "uuid": "2ead33ab-8943-4277-ba30-c5681f8849c4",
+      "slug": "quasiquote",
+      "name": "Quasiquote"
     }
   ],
   "key_features": [

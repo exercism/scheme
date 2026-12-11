@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "Build lists and nested data from a template with quasiquote, filling in parts with unquote (,) and unquote-splicing (,@)."
+}
