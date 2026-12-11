@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://www.r6rs.org/final/html/r6rs-lib/r6rs-lib-Z-H-12.html#node_sec_11.4",
+    "description": "Exact bitwise arithmetic in the R6RS libraries"
+  },
+  {
+    "url": "https://www.gnu.org/software/guile/manual/html_node/rnrs-arithmetic-bitwise.html",
+    "description": "R6RS bitwise arithmetic in the Guile manual"
+  },
+  {
+    "url": "https://en.wikipedia.org/wiki/Bitwise_operation",
+    "description": "Bitwise operations on Wikipedia"
+  }
+]

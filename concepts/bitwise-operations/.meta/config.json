@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "Work on the bits of integers with bitwise-and, bitwise-ior, bitwise-xor and bitwise-not, shift them left and right, and test single bits."
+}
