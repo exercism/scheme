@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "Sort lists and vectors with list-sort, vector-sort and vector-sort!, using comparison procedures of your own, and break ties with a second key."
+}

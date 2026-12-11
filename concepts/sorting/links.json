@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://www.r6rs.org/final/html/r6rs-lib/r6rs-lib-Z-H-5.html#node_chap_4",
+    "description": "Sorting in the R6RS libraries"
+  },
+  {
+    "url": "https://www.scheme.com/tspl4/objects.html#./objects:s62",
+    "description": "list-sort in The Scheme Programming Language"
+  },
+  {
+    "url": "https://www.gnu.org/software/guile/manual/html_node/rnrs-sorting.html",
+    "description": "R6RS sorting in the Guile manual"
+  }
+]

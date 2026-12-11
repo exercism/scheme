@@ -284,6 +284,20 @@
           "higher-order-procedures"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "ordering-ordeal",
+        "name": "Ordering Ordeal",
+        "uuid": "ebebe8e0-1f33-48f2-9352-7fcf40228465",
+        "concepts": [
+          "sorting"
+        ],
+        "prerequisites": [
+          "higher-order-procedures",
+          "vectors",
+          "association-lists"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1158,6 +1172,11 @@
       "uuid": "bda9bca6-3b30-4fce-aa4e-ade13ba73c9c",
       "slug": "rational-numbers",
       "name": "Rational Numbers"
+    },
+    {
+      "uuid": "2f9bf688-d8e6-4a1d-b34b-0b2b4f8a97c6",
+      "slug": "sorting",
+      "name": "Sorting"
     }
   ],
   "key_features": [
