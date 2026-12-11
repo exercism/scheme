@@ -1,0 +1,18 @@
+[
+  {
+    "url": "https://www.r6rs.org/final/html/r6rs-lib/r6rs-lib-Z-H-9.html#node_sec_8.2",
+    "description": "R6RS libraries: port I/O, including string ports"
+  },
+  {
+    "url": "https://www.r6rs.org/final/html/r6rs-lib/r6rs-lib-Z-H-9.html#node_sec_8.3",
+    "description": "R6RS libraries: simple I/O, with display, write, newline and read"
+  },
+  {
+    "url": "https://www.scheme.com/tspl4/io.html#./io:h4",
+    "description": "The Scheme Programming Language: String and Bytevector Ports"
+  },
+  {
+    "url": "https://www.gnu.org/software/guile/manual/html_node/rnrs-io-ports.html",
+    "description": "Guile manual: R6RS I/O ports"
+  }
+]
