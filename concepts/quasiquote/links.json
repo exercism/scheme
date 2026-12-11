@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://www.r6rs.org/final/html/r6rs/r6rs-Z-H-14.html#node_sec_11.17",
+    "description": "R6RS: quasiquotation"
+  },
+  {
+    "url": "https://www.scheme.com/tspl4/objects.html#./objects:h1",
+    "description": "The Scheme Programming Language: Constants and Quotation"
+  },
+  {
+    "url": "https://www.gnu.org/software/guile/manual/html_node/Expression-Syntax.html",
+    "description": "Guile manual: Expression Syntax, including quasiquote"
+  }
+]

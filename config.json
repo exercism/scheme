@@ -1215,6 +1215,11 @@
       "name": "Bitwise Operations"
     },
     {
+      "uuid": "2ead33ab-8943-4277-ba30-c5681f8849c4",
+      "slug": "quasiquote",
+      "name": "Quasiquote"
+    },
+    {
       "uuid": "6ede04b4-45c4-4c97-a848-80b388c25599",
       "slug": "string-ports",
       "name": "String Ports"
