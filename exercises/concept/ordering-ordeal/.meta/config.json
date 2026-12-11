@@ -1,0 +1,21 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "ordering-ordeal.scm"
+    ],
+    "test": [
+      "test.scm",
+      "test-util.ss"
+    ],
+    "exemplar": [
+      ".meta/exemplar.scm"
+    ]
+  },
+  "forked_from": [
+    "julia/ordering-ordeal"
+  ],
+  "blurb": "Learn about sorting by scheduling the day's orders at a factory that makes quilts for turtles."
+}
