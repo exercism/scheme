@@ -1,0 +1,18 @@
+[
+  {
+    "url": "https://www.r6rs.org/final/html/r6rs/r6rs-Z-H-14.html#node_sec_11.15",
+    "description": "R6RS: control features, including values and call-with-values"
+  },
+  {
+    "url": "https://www.r6rs.org/final/html/r6rs/r6rs-Z-H-14.html#node_sec_11.4.6",
+    "description": "R6RS: binding constructs, including let-values and let*-values"
+  },
+  {
+    "url": "https://www.scheme.com/tspl4/control.html#./control:h8",
+    "description": "The Scheme Programming Language: Multiple Values"
+  },
+  {
+    "url": "https://www.gnu.org/software/guile/manual/html_node/Multiple-Values.html",
+    "description": "Guile manual: Multiple Values"
+  }
+]
