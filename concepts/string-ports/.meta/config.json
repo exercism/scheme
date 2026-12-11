@@ -1,0 +1,7 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": [],
+  "blurb": "Write to ports with display and write, collect output in a string with call-with-string-output-port, and read Scheme data from a string with read."
+}

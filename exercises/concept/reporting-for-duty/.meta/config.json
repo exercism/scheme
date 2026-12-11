@@ -1,0 +1,21 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "reporting-for-duty.scm"
+    ],
+    "test": [
+      "test.scm",
+      "test-util.ss"
+    ],
+    "exemplar": [
+      ".meta/exemplar.scm"
+    ]
+  },
+  "forked_from": [
+    "common-lisp/reporting-for-duty"
+  ],
+  "blurb": "Learn about string ports by writing reports for Layla the Lisp Alien."
+}
