@@ -25,15 +25,15 @@ Teach the `string-ports` concept: writing to and reading from ports, and string 
 
 ## Prerequisites
 
-- `strings`: string literals and escapes.
-- `higher-order-procedures`: procedures as arguments, for `call-with-string-output-port`.
+- `chars`, only to set the syllabus order: no task uses characters.
+- Through `chars`: `strings`, for string literals and escapes, and `higher-order-procedures`, for procedures as arguments to `call-with-string-output-port`.
 
 ## Notes for maintainers
 
 - Adapted from Common Lisp's `reporting-for-duty`, which uses `format` with `~A`, `~S` and `~%`.
   Here `display` stands in for `~A`, `write` for `~S`, and `newline` for `~%`.
 - Common Lisp's tests use the symbol `a` and `nil` as values.
-  Symbols are not a prerequisite, so the tests use numbers, lists, strings and booleans instead.
+  The tests use numbers, lists, strings and booleans instead, which `display` and `write` show more distinctly.
 - Common Lisp's `format` with `nil` returns a string, and with `t` prints; here tasks 2 and 3 always take a port, and the tests pass a string port.
 - Common Lisp's `~&` writes a newline only if the line isn't already empty; R6RS has no equivalent, so task 2 writes plain newlines, with the same result.
 - Task 4, `read-two-quarters`, is new, to practise `open-string-input-port` and `read`.

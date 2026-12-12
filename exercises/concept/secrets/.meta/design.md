@@ -25,8 +25,8 @@ Teach the `bitwise-operations` concept: the R6RS bitwise procedures on exact int
 
 ## Prerequisites
 
-- `numbers`: exact integers.
-- `conditionals`: booleans, for task 5.
+- `higher-order-procedures`, only to set the syllabus order: no task needs it.
+- Through it: `numbers`, for exact integers, and `conditionals`, for booleans in task 5.
 
 ## Notes for maintainers
 

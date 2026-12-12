@@ -26,8 +26,7 @@ Teach the `errors` concept: raising exceptions with `error`, `assertion-violatio
 ## Prerequisites
 
 - `records`: the `machine-error` record type of task 3.
-- `let`: naming both problems in task 4 before deciding whether to raise.
-- Through `records`: `symbols`, `conditionals`, and `booleans` for `not` and `or`.
+- Through `records`: `let`, for naming both problems in task 4 before deciding whether to raise; `symbols`; `conditionals`; and `booleans`, for `not` and `or`.
 
 ## Notes for maintainers
 

@@ -25,8 +25,8 @@ Teach the `macros` concept: defining new syntax with `define-syntax` and `syntax
 
 ## Prerequisites
 
-- `lambda`, and the concepts up its chain: `let`, `conditionals` (`cond`), `lists` and `numbers`.
-- `symbols`: the signal names of task 4, and the results in the introduction's examples.
+- `equality`, only to set the syllabus order: no task needs more than `eq?` or `=`.
+- Through `equality`: `lambda`, and the concepts up its chain: `let`, `conditionals` (`cond`), `lists` and `numbers`; and `symbols`, for the signal names of task 4 and the results in the introduction's examples.
 
 ## Notes for maintainers
 

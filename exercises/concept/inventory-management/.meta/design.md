@@ -24,8 +24,8 @@ Teach the `association-lists` concept: storing keys and values in a list of pair
 
 ## Prerequisites
 
-- `symbols`: item names are symbols, compared with `eq?`.
-- `higher-order-procedures`: `map`, `filter`, `fold-left` and `max`, and through it `lambda`, `let` and `lists`.
+- `chars`, only to set the syllabus order: no task uses characters.
+- Through `chars`: `symbols`, since item names are symbols, compared with `eq?`; and `higher-order-procedures`, for `map`, `filter`, `fold-left` and `max`, and through it `lambda`, `let` and `lists`.
 
 ## Notes for maintainers
 

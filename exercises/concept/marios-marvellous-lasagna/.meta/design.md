@@ -14,7 +14,7 @@ Teach the `let` concept: making local names with `let`, `let*` and internal `def
 ## Out of scope
 
 - Named `let`, which comes in `tail-recursion`, and `letrec` and `let-values`.
-- `if`, `cond` and booleans, which are not prerequisites: every task is pure arithmetic.
+- `if`, `cond` and booleans: every task is pure arithmetic.
 - Shadowing, which is in the docs but not practised.
 
 ## Concepts
@@ -23,7 +23,8 @@ Teach the `let` concept: making local names with `let`, `let*` and internal `def
 
 ## Prerequisites
 
-- `numbers`: exact arithmetic and `ceiling`, and through it `basics`.
+- `lists`, only to set the syllabus order: no task uses lists.
+- Through `lists`: `numbers`, for exact arithmetic and `ceiling`, and `basics`.
 
 ## Notes for maintainers
 

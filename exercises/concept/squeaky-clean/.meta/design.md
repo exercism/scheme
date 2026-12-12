@@ -25,8 +25,10 @@ Teach the `chars` concept: character literals, comparing, testing and changing c
 
 ## Prerequisites
 
-- `strings`: `string-append` and the empty string.
-- `recursion`: working through a list.
+- `symbols`, only to set the syllabus order: no task needs symbols.
+- `higher-order-procedures`, which a solution may use, as with `filter` or `map` over the list of characters.
+- `tail-recursion`, which a solution may use, as with an accumulator or named `let`.
+- Through these: `strings`, for `string-append` and the empty string, and `recursion`, for working through a list.
 
 ## Notes for maintainers
 

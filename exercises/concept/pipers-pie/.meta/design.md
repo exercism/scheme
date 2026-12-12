@@ -23,8 +23,7 @@ Teach the `tail-recursion` concept: writing loops as tail-recursive procedures, 
 
 ## Prerequisites
 
-- `recursion`: recursive procedures, and a base case.
-- `let`: `let`, `let*` and internal `define`, which named `let` builds on.
+- `lambda`, and through it `recursion`, for recursive procedures and a base case, and `let`, for `let`, `let*` and internal `define`, which named `let` builds on.
 - Through these, `numbers`, for exact fractions and `inexact`.
 
 ## Notes for maintainers
