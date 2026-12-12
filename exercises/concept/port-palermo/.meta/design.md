@@ -23,8 +23,8 @@ Teach the `symbols` concept: using symbols as names from a fixed set, comparing 
 
 ## Prerequisites
 
-- `lists`: the quote mark for lists, and through it `conditionals` and `booleans`.
-- `strings`: `substring`, `string-length`, `string-upcase` and `string=?`, needed to look inside a symbol.
+- `lambda`, only to set the syllabus order: no task needs it.
+- Through `lambda`: `lists`, for the quote mark for lists, and through it `conditionals` and `booleans`; and `strings`, for `substring`, `string-length`, `string-upcase` and `string=?`, needed to look inside a symbol.
 
 ## Notes for maintainers
 

@@ -89,7 +89,8 @@
           "lists"
         ],
         "prerequisites": [
-          "conditionals"
+          "conditionals",
+          "numbers"
         ],
         "status": "wip"
       },
@@ -113,7 +114,7 @@
           "strings"
         ],
         "prerequisites": [
-          "conditionals"
+          "lists"
         ],
         "status": "wip"
       },
@@ -125,8 +126,7 @@
           "symbols"
         ],
         "prerequisites": [
-          "lists",
-          "strings"
+          "lambda"
         ],
         "status": "wip"
       },
@@ -138,8 +138,9 @@
           "chars"
         ],
         "prerequisites": [
-          "strings",
-          "recursion"
+          "symbols",
+          "higher-order-procedures",
+          "tail-recursion"
         ],
         "status": "wip"
       },
@@ -151,7 +152,7 @@
           "let"
         ],
         "prerequisites": [
-          "numbers"
+          "lists"
         ],
         "status": "wip"
       },
@@ -164,7 +165,8 @@
         ],
         "prerequisites": [
           "let",
-          "lists"
+          "recursion",
+          "strings"
         ],
         "status": "wip"
       },
@@ -188,8 +190,7 @@
           "tail-recursion"
         ],
         "prerequisites": [
-          "recursion",
-          "let"
+          "lambda"
         ],
         "status": "wip"
       },
@@ -201,8 +202,7 @@
           "association-lists"
         ],
         "prerequisites": [
-          "symbols",
-          "higher-order-procedures"
+          "chars"
         ],
         "status": "wip"
       },
@@ -226,9 +226,7 @@
           "vectors"
         ],
         "prerequisites": [
-          "lists",
-          "tail-recursion",
-          "higher-order-procedures"
+          "chars"
         ],
         "status": "wip"
       },
@@ -240,8 +238,6 @@
           "equality"
         ],
         "prerequisites": [
-          "chars",
-          "symbols",
           "vectors"
         ],
         "status": "wip"
@@ -254,8 +250,7 @@
           "records"
         ],
         "prerequisites": [
-          "symbols",
-          "conditionals"
+          "chars"
         ],
         "status": "wip"
       },
@@ -267,8 +262,7 @@
           "errors"
         ],
         "prerequisites": [
-          "records",
-          "let"
+          "records"
         ],
         "status": "wip"
       },
@@ -280,7 +274,6 @@
           "rational-numbers"
         ],
         "prerequisites": [
-          "numbers",
           "higher-order-procedures"
         ],
         "status": "wip"
@@ -293,7 +286,6 @@
           "sorting"
         ],
         "prerequisites": [
-          "higher-order-procedures",
           "vectors",
           "association-lists"
         ],
@@ -307,8 +299,7 @@
           "bitwise-operations"
         ],
         "prerequisites": [
-          "numbers",
-          "conditionals"
+          "higher-order-procedures"
         ],
         "status": "wip"
       },
@@ -320,8 +311,7 @@
           "string-ports"
         ],
         "prerequisites": [
-          "strings",
-          "higher-order-procedures"
+          "chars"
         ],
         "status": "wip"
       },
@@ -333,8 +323,7 @@
           "macros"
         ],
         "prerequisites": [
-          "lambda",
-          "symbols"
+          "equality"
         ],
         "status": "wip"
       }

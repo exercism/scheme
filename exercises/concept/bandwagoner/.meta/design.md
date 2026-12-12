@@ -25,8 +25,8 @@ Teach the `records` concept: defining record types with R6RS `define-record-type
 
 ## Prerequisites
 
-- `symbols`: `eq?`, and through it `strings` for `string=?`.
-- `conditionals`: `or`, `and`, and the comparisons `>=` and `>`.
+- `chars`, only to set the syllabus order: no task uses characters.
+- Through `chars`: `symbols`, for `eq?`, and `strings`, for `string=?`; and `conditionals`, for `or`, `and`, and the comparisons `>=` and `>`.
 
 ## Notes for maintainers
 

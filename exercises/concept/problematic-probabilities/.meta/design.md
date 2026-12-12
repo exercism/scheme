@@ -24,8 +24,7 @@ Teach the `rational-numbers` concept: exact fractions, and how they differ from 
 
 ## Prerequisites
 
-- `numbers`: exact and inexact numbers, `exact` and `inexact`.
-- `higher-order-procedures`: `map` with two lists, and `apply` or `fold-left`; and through it `let` and `lambda`.
+- `higher-order-procedures`: `map` with two lists, and `apply` or `fold-left`; and through it `let`, `lambda` and `numbers`, for exact and inexact numbers, `exact` and `inexact`.
 
 ## Notes for maintainers
 

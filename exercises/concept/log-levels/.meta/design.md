@@ -18,7 +18,7 @@ Teach the `strings` concept: taking strings apart by position, joining them, com
 - `string<?` and the other orderings, and the case-insensitive `-ci` comparisons.
 - Searching, splitting and trimming strings: R6RS has no procedures for them, and Guile's (such as `string-contains`) are missing from Chez Scheme.
 - Escapes, apart from reading a test message that contains `\"`.
-- Lists, which are not a prerequisite.
+- Lists, which this concept does not need.
 
 ## Concepts
 
@@ -26,7 +26,8 @@ Teach the `strings` concept: taking strings apart by position, joining them, com
 
 ## Prerequisites
 
-- `conditionals`: `cond` and `=`, and through it `booleans`.
+- `lists`, only to set the syllabus order: no task uses lists.
+- Through `lists`: `conditionals`, for `cond` and `=`, and `booleans`.
 
 ## Notes for maintainers
 
