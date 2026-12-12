@@ -58,11 +58,11 @@
         "status": "wip"
       },
       {
-        "slug": "currency-exchange",
-        "name": "Currency Exchange",
-        "uuid": "63e517c0-7fc4-4fbe-8cd9-200cefc9a22c",
+        "slug": "cars-assemble",
+        "name": "Cars, Assemble!",
+        "uuid": "377bb5b4-d392-4408-b2c1-22befe3f4aed",
         "concepts": [
-          "numbers"
+          "conditionals"
         ],
         "prerequisites": [
           "booleans"
@@ -70,11 +70,11 @@
         "status": "wip"
       },
       {
-        "slug": "cars-assemble",
-        "name": "Cars, Assemble!",
-        "uuid": "377bb5b4-d392-4408-b2c1-22befe3f4aed",
+        "slug": "currency-exchange",
+        "name": "Currency Exchange",
+        "uuid": "63e517c0-7fc4-4fbe-8cd9-200cefc9a22c",
         "concepts": [
-          "conditionals"
+          "numbers"
         ],
         "prerequisites": [
           "booleans"
@@ -119,32 +119,6 @@
         "status": "wip"
       },
       {
-        "slug": "port-palermo",
-        "name": "Port of Palermo",
-        "uuid": "5022104b-b2d7-4652-824d-d1d060ab0729",
-        "concepts": [
-          "symbols"
-        ],
-        "prerequisites": [
-          "lambda"
-        ],
-        "status": "wip"
-      },
-      {
-        "slug": "squeaky-clean",
-        "name": "Squeaky Clean",
-        "uuid": "e0b823c2-129b-4278-996c-e078af90203c",
-        "concepts": [
-          "chars"
-        ],
-        "prerequisites": [
-          "symbols",
-          "higher-order-procedures",
-          "tail-recursion"
-        ],
-        "status": "wip"
-      },
-      {
         "slug": "marios-marvellous-lasagna",
         "name": "Mario's Marvellous Lasagna",
         "uuid": "e5673cad-4b4f-4569-99a3-13742dbd57e9",
@@ -171,6 +145,18 @@
         "status": "wip"
       },
       {
+        "slug": "pipers-pie",
+        "name": "Piper's Pie",
+        "uuid": "513fe97d-e080-4d3e-88ff-bda60d5fd5c2",
+        "concepts": [
+          "tail-recursion"
+        ],
+        "prerequisites": [
+          "lambda"
+        ],
+        "status": "wip"
+      },
+      {
         "slug": "cheese-club",
         "name": "Cheese Club",
         "uuid": "87d5d6df-7a3d-43ad-a16a-3e21d8b0349d",
@@ -183,14 +169,28 @@
         "status": "wip"
       },
       {
-        "slug": "pipers-pie",
-        "name": "Piper's Pie",
-        "uuid": "513fe97d-e080-4d3e-88ff-bda60d5fd5c2",
+        "slug": "port-palermo",
+        "name": "Port of Palermo",
+        "uuid": "5022104b-b2d7-4652-824d-d1d060ab0729",
         "concepts": [
-          "tail-recursion"
+          "symbols"
         ],
         "prerequisites": [
           "lambda"
+        ],
+        "status": "wip"
+      },
+      {
+        "slug": "squeaky-clean",
+        "name": "Squeaky Clean",
+        "uuid": "e0b823c2-129b-4278-996c-e078af90203c",
+        "concepts": [
+          "chars"
+        ],
+        "prerequisites": [
+          "symbols",
+          "higher-order-procedures",
+          "tail-recursion"
         ],
         "status": "wip"
       },
@@ -227,6 +227,19 @@
         ],
         "prerequisites": [
           "chars"
+        ],
+        "status": "wip"
+      },
+      {
+        "slug": "ordering-ordeal",
+        "name": "Ordering Ordeal",
+        "uuid": "ebebe8e0-1f33-48f2-9352-7fcf40228465",
+        "concepts": [
+          "sorting"
+        ],
+        "prerequisites": [
+          "vectors",
+          "association-lists"
         ],
         "status": "wip"
       },
@@ -275,19 +288,6 @@
         ],
         "prerequisites": [
           "higher-order-procedures"
-        ],
-        "status": "wip"
-      },
-      {
-        "slug": "ordering-ordeal",
-        "name": "Ordering Ordeal",
-        "uuid": "ebebe8e0-1f33-48f2-9352-7fcf40228465",
-        "concepts": [
-          "sorting"
-        ],
-        "prerequisites": [
-          "vectors",
-          "association-lists"
         ],
         "status": "wip"
       },
@@ -1112,14 +1112,14 @@
       "name": "Booleans"
     },
     {
-      "uuid": "d1c5a070-488d-4893-a795-fa98be3e96d1",
-      "slug": "numbers",
-      "name": "Numbers"
-    },
-    {
       "uuid": "a14bfe1f-c313-4db3-8b37-21f6bac9a79c",
       "slug": "conditionals",
       "name": "Conditionals"
+    },
+    {
+      "uuid": "d1c5a070-488d-4893-a795-fa98be3e96d1",
+      "slug": "numbers",
+      "name": "Numbers"
     },
     {
       "uuid": "d50904eb-307a-497d-8239-3aa32e2c4dee",
@@ -1137,16 +1137,6 @@
       "name": "Strings"
     },
     {
-      "uuid": "c19915b3-bc9b-47eb-b120-2525957fe20e",
-      "slug": "symbols",
-      "name": "Symbols"
-    },
-    {
-      "uuid": "23050080-6b29-4a2f-8bd9-1c028e5fd6ec",
-      "slug": "chars",
-      "name": "Chars"
-    },
-    {
       "uuid": "581e9329-412d-4ee5-a151-07ce792f8a2f",
       "slug": "let",
       "name": "Let"
@@ -1157,14 +1147,24 @@
       "name": "Lambda"
     },
     {
+      "uuid": "e0ceac11-142a-433b-b791-233a2bbdb17a",
+      "slug": "tail-recursion",
+      "name": "Tail Recursion"
+    },
+    {
       "uuid": "eae1b3da-e565-45b4-a410-29c63308ad50",
       "slug": "higher-order-procedures",
       "name": "Higher-Order Procedures"
     },
     {
-      "uuid": "e0ceac11-142a-433b-b791-233a2bbdb17a",
-      "slug": "tail-recursion",
-      "name": "Tail Recursion"
+      "uuid": "c19915b3-bc9b-47eb-b120-2525957fe20e",
+      "slug": "symbols",
+      "name": "Symbols"
+    },
+    {
+      "uuid": "23050080-6b29-4a2f-8bd9-1c028e5fd6ec",
+      "slug": "chars",
+      "name": "Chars"
     },
     {
       "uuid": "aa145d5b-aec9-4be3-994a-0975637a74ff",
@@ -1180,6 +1180,11 @@
       "uuid": "cdd59084-dce8-4bfb-b1e5-d3fecf10c7fc",
       "slug": "vectors",
       "name": "Vectors"
+    },
+    {
+      "uuid": "2f9bf688-d8e6-4a1d-b34b-0b2b4f8a97c6",
+      "slug": "sorting",
+      "name": "Sorting"
     },
     {
       "uuid": "a78c2b9a-340d-41ff-b164-a8f3c3f36e90",
@@ -1202,9 +1207,9 @@
       "name": "Rational Numbers"
     },
     {
-      "uuid": "2f9bf688-d8e6-4a1d-b34b-0b2b4f8a97c6",
-      "slug": "sorting",
-      "name": "Sorting"
+      "uuid": "0f72a417-04e5-43c5-ae8d-3a762d05ae69",
+      "slug": "bitwise-operations",
+      "name": "Bitwise Operations"
     },
     {
       "uuid": "89f5c105-33a0-4602-9484-afe6d24bbc5e",
@@ -1212,19 +1217,14 @@
       "name": "Multiple Values"
     },
     {
-      "uuid": "0f72a417-04e5-43c5-ae8d-3a762d05ae69",
-      "slug": "bitwise-operations",
-      "name": "Bitwise Operations"
+      "uuid": "6ede04b4-45c4-4c97-a848-80b388c25599",
+      "slug": "string-ports",
+      "name": "String Ports"
     },
     {
       "uuid": "2ead33ab-8943-4277-ba30-c5681f8849c4",
       "slug": "quasiquote",
       "name": "Quasiquote"
-    },
-    {
-      "uuid": "6ede04b4-45c4-4c97-a848-80b388c25599",
-      "slug": "string-ports",
-      "name": "String Ports"
     },
     {
       "uuid": "a0d6ea74-0673-48ad-b73a-d7365d2c1614",
