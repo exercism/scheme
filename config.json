@@ -872,6 +872,14 @@
         "difficulty": 5
       },
       {
+        "slug": "killer-sudoku-helper",
+        "name": "Killer Sudoku Helper",
+        "uuid": "48dc8e4a-384d-47de-8ca3-7aa47b2d46ce",
+        "practices": [],
+        "prerequisites": [],
+        "difficulty": 5
+      },
+      {
         "slug": "list-ops",
         "name": "List Ops",
         "uuid": "903374d2-8155-4fe3-bf90-5b6359c7b5cc",
