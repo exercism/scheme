@@ -184,7 +184,7 @@ If you need `#t` exactly, convert it with `(if (member x lst) #t #f)`.
 
 `member` compares values with `equal?`, which works for numbers, strings and lists.
 For numbers, `equal?` also compares exactness: `(member 2 '(1.0 2.0 3.0))` is `#f`, even though `(= 2 2.0)` is `#t`.
-The [Equality concept][concept-equality] explains `equal?`, and its faster relatives `memv` and `memq`.
+The [Equality concept][concept-equality] explains `equal?`, and its faster relatives `eqv?` and `eq?`, which `memv` and `memq` use in place of `equal?`.
 
 ## Speed
 

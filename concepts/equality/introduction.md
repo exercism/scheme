@@ -29,8 +29,8 @@ It treats exact and inexact numbers as different:
 (eqv? 13 13.0)  ; => #f
 ```
 
-`equal?` compares strings, pairs, lists and vectors by their contents, element by element.
-It compares the elements with `eqv?`.
+`equal?` compares strings, pairs, lists and vectors by their contents, element by element, all the way down.
+It compares anything else, such as numbers and characters, with `eqv?`.
 
 `cons` makes a *pair* from any two values.
 When the second value is not a list, the pair prints with a dot between them: `(cons 1 2)` is `(1 . 2)`, and `car` and `cdr` return its two halves.

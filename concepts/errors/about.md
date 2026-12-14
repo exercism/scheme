@@ -72,7 +72,7 @@ Most of these are assertion violations, in both Guile and Chez Scheme, but the d
 | ------------------- | ---------------------------------------- | --------------------------- |
 | `(car '())`         | who `"car"`, a string                    | who `car`, a symbol         |
 | `(div 7 0)`         | a violation, but not an assertion violation | an assertion violation   |
-| `(/ 1.0 0)`         | raises an exception                      | returns `+inf.0`            |
+| `(/ 1.0 x)`, `x` is `0` | raises an exception                  | returns `+inf.0`            |
 
 So do not depend on the exact kind of a built-in error, nor on its message.
 `violation?`, from the next section, catches all of these in both implementations.
