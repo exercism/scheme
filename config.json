@@ -3,7 +3,7 @@
   "slug": "scheme",
   "active": true,
   "status": {
-    "concept_exercises": false,
+    "concept_exercises": true,
     "test_runner": true,
     "representer": false,
     "analyzer": false
@@ -43,7 +43,7 @@
           "basics"
         ],
         "prerequisites": [],
-        "status": "wip"
+        "status": "beta"
       },
       {
         "slug": "annalyns-infiltration",
@@ -55,7 +55,7 @@
         "prerequisites": [
           "basics"
         ],
-        "status": "wip"
+        "status": "beta"
       },
       {
         "slug": "cars-assemble",
@@ -67,7 +67,7 @@
         "prerequisites": [
           "booleans"
         ],
-        "status": "wip"
+        "status": "beta"
       },
       {
         "slug": "currency-exchange",
@@ -79,7 +79,7 @@
         "prerequisites": [
           "booleans"
         ],
-        "status": "wip"
+        "status": "beta"
       },
       {
         "slug": "tracks-on-tracks-on-tracks",
@@ -92,7 +92,7 @@
           "conditionals",
           "numbers"
         ],
-        "status": "wip"
+        "status": "beta"
       },
       {
         "slug": "bird-count",
@@ -104,7 +104,7 @@
         "prerequisites": [
           "lists"
         ],
-        "status": "wip"
+        "status": "beta"
       },
       {
         "slug": "log-levels",
@@ -116,7 +116,7 @@
         "prerequisites": [
           "lists"
         ],
-        "status": "wip"
+        "status": "beta"
       },
       {
         "slug": "marios-marvellous-lasagna",
@@ -128,7 +128,7 @@
         "prerequisites": [
           "lists"
         ],
-        "status": "wip"
+        "status": "beta"
       },
       {
         "slug": "coordinate-transformation",
@@ -142,7 +142,7 @@
           "recursion",
           "strings"
         ],
-        "status": "wip"
+        "status": "beta"
       },
       {
         "slug": "pipers-pie",
@@ -154,7 +154,7 @@
         "prerequisites": [
           "lambda"
         ],
-        "status": "wip"
+        "status": "beta"
       },
       {
         "slug": "cheese-club",
@@ -166,7 +166,7 @@
         "prerequisites": [
           "lambda"
         ],
-        "status": "wip"
+        "status": "beta"
       },
       {
         "slug": "port-palermo",
@@ -178,7 +178,7 @@
         "prerequisites": [
           "lambda"
         ],
-        "status": "wip"
+        "status": "beta"
       },
       {
         "slug": "squeaky-clean",
@@ -192,7 +192,7 @@
           "higher-order-procedures",
           "tail-recursion"
         ],
-        "status": "wip"
+        "status": "beta"
       },
       {
         "slug": "inventory-management",
@@ -204,7 +204,7 @@
         "prerequisites": [
           "chars"
         ],
-        "status": "wip"
+        "status": "beta"
       },
       {
         "slug": "high-score-board",
@@ -216,7 +216,7 @@
         "prerequisites": [
           "association-lists"
         ],
-        "status": "wip"
+        "status": "beta"
       },
       {
         "slug": "elyses-enchantments",
@@ -228,7 +228,7 @@
         "prerequisites": [
           "chars"
         ],
-        "status": "wip"
+        "status": "beta"
       },
       {
         "slug": "ordering-ordeal",
@@ -241,7 +241,7 @@
           "vectors",
           "association-lists"
         ],
-        "status": "wip"
+        "status": "beta"
       },
       {
         "slug": "key-comparison",
@@ -253,7 +253,7 @@
         "prerequisites": [
           "vectors"
         ],
-        "status": "wip"
+        "status": "beta"
       },
       {
         "slug": "bandwagoner",
@@ -265,7 +265,7 @@
         "prerequisites": [
           "chars"
         ],
-        "status": "wip"
+        "status": "beta"
       },
       {
         "slug": "factory-sensors",
@@ -277,7 +277,7 @@
         "prerequisites": [
           "records"
         ],
-        "status": "wip"
+        "status": "beta"
       },
       {
         "slug": "problematic-probabilities",
@@ -289,7 +289,7 @@
         "prerequisites": [
           "higher-order-procedures"
         ],
-        "status": "wip"
+        "status": "beta"
       },
       {
         "slug": "secrets",
@@ -301,7 +301,7 @@
         "prerequisites": [
           "higher-order-procedures"
         ],
-        "status": "wip"
+        "status": "beta"
       },
       {
         "slug": "reporting-for-duty",
@@ -313,7 +313,7 @@
         "prerequisites": [
           "chars"
         ],
-        "status": "wip"
+        "status": "beta"
       },
       {
         "slug": "signal-stencils",
@@ -325,7 +325,7 @@
         "prerequisites": [
           "equality"
         ],
-        "status": "wip"
+        "status": "beta"
       }
     ],
     "practice": [
