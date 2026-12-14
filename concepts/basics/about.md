@@ -58,7 +58,7 @@ This will be discussed more fully in the [Numbers concept][concept-numbers].
 ```
 
 For negative numbers, `div` rounds down, as Python's `//` does, so `(div -8 3)` is `-3` and `(mod -8 3)` is `1`.
-In C, Java and JavaScript, `/` and `%` give `-2` and `-2`.
+In C and Java, integer `/` and `%` give `-2` and `-2`, as do `Math.trunc(-8 / 3)` and `-8 % 3` in JavaScript.
 
 ## Definitions
 

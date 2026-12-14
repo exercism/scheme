@@ -36,7 +36,7 @@ Two values that are made separately, such as strings, pairs, vectors and procedu
 R6RS leaves `eq?` unspecified for numbers, characters and empty strings, so do not use it for them.
 Guile and Chez Scheme both return `#t` for small integers and characters.
 For large integers, inexact numbers and empty strings, the answer varies even within one implementation.
-Guile merges equal constants in a file it has compiled, so there `(eq? 2.5 2.5)` is `#t`, though it is `#f` at Guile's REPL and in Chez Scheme:
+Guile merges equal constants in the code it compiles, which includes a file and its REPL, so there `(eq? 2.5 2.5)` is `#t`, though it is `#f` in Chez Scheme:
 
 ```scheme
 (eq? 2 2)                                          ; => #t in both, but not guaranteed
@@ -178,7 +178,8 @@ Write one from the type-specific predicates:
 
 `for-all` from the [Higher-Order Procedures concept][concept-higher-order-procedures] takes several lists, so it can compare them element by element.
 
-Check the lengths first: R6RS requires lists of the same length, and for different lengths Guile returns `#f`, while Chez Scheme reports an error.
+Check the lengths first: R6RS requires lists of the same length.
+For different lengths, Guile stops at the end of the shorter list, so `(for-all = '(1 2) '(1 2 3))` is `#t`, while Chez Scheme reports an error.
 
 ## Further reading
 
