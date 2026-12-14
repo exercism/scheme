@@ -17,5 +17,6 @@
   "forked_from": [
     "ruby/port-palermo"
   ],
+  "icon": "quayside-crew",
   "blurb": "Learn about symbols by keeping track of the ships in the port of Palermo."
 }

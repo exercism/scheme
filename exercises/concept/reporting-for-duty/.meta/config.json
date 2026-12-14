@@ -17,5 +17,6 @@
   "forked_from": [
     "common-lisp/reporting-for-duty"
   ],
+  "icon": "secure-munchester-united",
   "blurb": "Learn about string ports by writing reports for Layla the Lisp Alien."
 }
