@@ -21,8 +21,7 @@ exercise_slug=""
 # Practice exercises whose example solutions run only under Guile:
 #   acronym: uses Guile's regex module
 #   say, wordy: use Guile's string-join and string-split
-#   house: unquoted vector literal, which Chez rejects
-guile_only='["acronym", "house", "say", "wordy"]'
+guile_only='["acronym", "say", "wordy"]'
 
 while [[ $# -gt 0 ]]; do
     case "$1" in
