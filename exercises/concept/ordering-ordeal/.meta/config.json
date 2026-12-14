@@ -17,5 +17,6 @@
   "forked_from": [
     "julia/ordering-ordeal"
   ],
+  "icon": "sorting-room",
   "blurb": "Learn about sorting by scheduling the day's orders at a factory that makes quilts for turtles."
 }

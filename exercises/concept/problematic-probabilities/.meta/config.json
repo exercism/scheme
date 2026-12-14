@@ -17,5 +17,6 @@
   "forked_from": [
     "julia/problematic-probabilities"
   ],
+  "icon": "die",
   "blurb": "Learn about rational numbers by checking whether floating-point rounding has changed the results of some studies."
 }

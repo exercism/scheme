@@ -17,5 +17,6 @@
   "forked_from": [
     "elm/marios-marvellous-lasagna"
   ],
+  "icon": "documented-lasagna",
   "blurb": "Learn about local names with let, let* and internal define by cooking a lasagna from a new cookbook."
 }

@@ -17,5 +17,6 @@
   "forked_from": [
     "factor/signal-stencils"
   ],
+  "icon": "template-escaper",
   "blurb": "Learn about macros by writing stencils that stamp out code for a signal station."
 }
