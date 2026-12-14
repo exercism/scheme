@@ -977,6 +977,14 @@
         ]
       },
       {
+        "slug": "game-of-life",
+        "name": "Conway's Game of Life",
+        "uuid": "814dd11a-2806-4c9d-b3c7-2e704f4dfb82",
+        "practices": [],
+        "prerequisites": [],
+        "difficulty": 6
+      },
+      {
         "slug": "flower-field",
         "name": "Flower Field",
         "uuid": "71385dd7-c040-448a-ad31-513061e6902e",

@@ -1,0 +1,20 @@
+{{ header }}
+
+(load "test-util.ss")
+
+{% macro matrix(rows, indent) -%}
+({% for row in rows %}{{ row | datum }}{% if not loop.last %}
+{{ " " * indent }}{% endif %}{% endfor %})
+{%- endmacro -%}
+
+(define test-cases
+  `(
+{%- for case in cases %}
+    (test-success "{{ loop.index }}. {{ case["description"] }}"
+        equal? tick
+        '({{ matrix(case["input"]["matrix"], 11) }})
+         '{{ matrix(case["expected"], 11) }})
+{%- endfor %}
+    ))
+
+(run-with-cli "{{ name }}.scm" (list test-cases))
