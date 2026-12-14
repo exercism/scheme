@@ -1,0 +1,15 @@
+{{ header }}
+
+(load "test-util.ss")
+
+(define test-cases
+  `(
+{%- for case in cases %}
+{%- set cage = case["input"]["cage"] %}
+    (test-success "{{ loop.index }}. {{ case["descriptions"] | join(" - ") }}"
+        equal? combinations '({{ cage["sum"] }} {{ cage["size"] }} {{ cage["exclude"] | datum }})
+        '{{ case["expected"] | datum }})
+{%- endfor %}
+    ))
+
+(run-with-cli "{{ name }}.scm" (list test-cases))

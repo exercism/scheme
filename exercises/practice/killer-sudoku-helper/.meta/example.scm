@@ -1,0 +1,20 @@
+(import (rnrs))
+
+(define (search sum size exclusions from)
+  (let ((solutions '()))
+    (let loop ((digit 9))
+      (when (>= digit from)
+        (unless (bitwise-bit-set? exclusions digit)
+          (let ((sum (- sum digit))
+                (size (- size 1))
+                (exclusions (logior exclusions (ash 1 digit)))
+                (from (+ digit 1)))
+            (cond
+              ((> size 0) (set! solutions (append (map (lambda (solution) (cons digit solution)) (search sum size exclusions from)) solutions)))
+              ((= sum 0) (set! solutions (cons (list digit) solutions))))))
+        (loop (- digit 1))))
+    solutions))
+
+(define (combinations sum size exclude)
+  (let ((exclusions (fold-left (lambda (acc digit) (logior acc (ash 1 digit))) 0 exclude)))
+    (search sum size exclusions 1)))
