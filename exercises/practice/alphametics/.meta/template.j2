@@ -1,0 +1,23 @@
+{{ header }}
+
+(load "test-util.ss")
+
+{% macro substitute(puzzle, mapping) -%}
+{% for ch in puzzle %}{{ mapping[ch] if ch in mapping else ch }}{% endfor %}
+{%- endmacro -%}
+
+(define test-cases
+  `(
+{%- for case in cases %}
+{%- if case["expected"] %}
+    (test-success "{{ loop.index }}. {{ case["description"] }}"
+        equal? solve '("{{ case["input"]["puzzle"] }}")
+        "{{ substitute(case["input"]["puzzle"], case["expected"]) }}")
+{%- else %}
+    (test-error "{{ loop.index }}. {{ case["description"] }}"
+        solve '("{{ case["input"]["puzzle"] }}"))
+{%- endif %}
+{%- endfor %}
+    ))
+
+(run-with-cli "{{ name }}.scm" (list test-cases))

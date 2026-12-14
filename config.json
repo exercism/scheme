@@ -1113,6 +1113,14 @@
         "practices": [],
         "prerequisites": [],
         "difficulty": 8
+      },
+      {
+        "slug": "alphametics",
+        "name": "Alphametics",
+        "uuid": "cede634e-fd31-468e-8a98-5dca2ac73187",
+        "practices": [],
+        "prerequisites": [],
+        "difficulty": 10
       }
     ]
   },
