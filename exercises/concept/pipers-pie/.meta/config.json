@@ -17,5 +17,6 @@
   "forked_from": [
     "elm/pipers-pie"
   ],
+  "icon": "kitchen-calculator",
   "blurb": "Learn about tail recursion by helping Piper calculate pi for her perfectly circular pies."
 }
