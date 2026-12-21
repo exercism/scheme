@@ -5,8 +5,8 @@
 (define test-cases
   `(
 {%- for case in cases %}
-    (test-success "{{ loop.index }}. {{ case["description"] }}"
-        eq? pangram? '("{{ case["input"]["sentence"] | replace('"', '\\"') }}") {{ case["expected"] }})
+    (test-success "{{ loop.index }}. {{ case.description }}"
+        eq? pangram? '("{{ case.given | replace('"', '\\"') }}") {{ case.expected | datum }})
 {% endfor %}    ))
 
 (run-with-cli "{{ name }}.scm" (list test-cases))

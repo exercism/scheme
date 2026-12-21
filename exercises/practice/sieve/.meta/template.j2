@@ -12,6 +12,15 @@
     (test-success "{{ loop.index }}. {{ case["description"] }}"
         equal? sieve '({{ case["input"]["limit"] }}) '{{ case["expected"] | format_list }})
 {%- endif %}
-{% endfor %}    ))
+{% endfor %}
+    (test-success "6. 1229 primes below 10000"
+        (lambda (result n) (= n (length result))) sieve '(10000) 1229)
+
+    (test-success "7. 9592 primes below 100000"
+        (lambda (result n) (= n (length result))) sieve '(100000) 9592)
+
+    (test-success "8. 78498 primes below 1000000"
+        (lambda (result n) (= n (length result))) sieve '(1000000) 78498)
+    ))
 
 (run-with-cli "{{ name }}.scm" (list test-cases))
