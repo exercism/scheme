@@ -5,7 +5,7 @@
 (define test-cases
   `(
 {%- for case in cases %}
-    (test-success "{{ loop.index }}. {{ case["description"] }}" eqv? leap-year? '({{ case["input"]["year"] }}) {{ case["expected"] }})
+    (test-success "{{ loop.index }}. {{ case.description }}" eqv? leap-year? '({{ case.given }}) {{ case.expected | datum }})
 {% endfor %}    ))
 
 (run-with-cli "{{ name }}.scm" (list test-cases))
