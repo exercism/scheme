@@ -1,27 +1,27 @@
 ; These tests are auto-generated with test data from:
 ; https://github.com/exercism/problem-specifications/blob/main/exercises/isbn-verifier/canonical-data.json
-; File last updated on 2026-10-12T04:36:45+00:00
+; File last updated on 2026-12-22T04:19:17+00:00
 
 (load "test-util.ss")
 
 (define test-cases
   `(
-    (test-success "1. valid isbn"
+    (test-success "1. valid ISBN"
         eq? valid? '("3-598-21508-8") #t)
 
-    (test-success "2. invalid isbn check digit"
+    (test-success "2. invalid ISBN check digit"
         eq? valid? '("3-598-21508-9") #f)
 
-    (test-success "3. valid isbn with a check digit of 10"
+    (test-success "3. valid ISBN with a check digit of 10"
         eq? valid? '("3-598-21507-X") #t)
 
     (test-success "4. check digit is a character other than X"
         eq? valid? '("3-598-21507-A") #f)
 
-    (test-success "5. invalid check digit in isbn is not treated as zero"
+    (test-success "5. invalid check digit in ISBN is not treated as zero"
         eq? valid? '("4-598-21507-B") #f)
 
-    (test-success "6. invalid character in isbn is not treated as zero"
+    (test-success "6. invalid character in ISBN is not treated as zero"
         eq? valid? '("3-598-P1581-X") #f)
 
     (test-success "7. X is only valid as a check digit"
@@ -33,28 +33,28 @@
     (test-success "9. X is not substituted by the value 10"
         eq? valid? '("3-598-2X507-5") #f)
 
-    (test-success "10. valid isbn without separating dashes"
+    (test-success "10. valid ISBN without separating dashes"
         eq? valid? '("3598215088") #t)
 
-    (test-success "11. isbn without separating dashes and X as check digit"
+    (test-success "11. ISBN without separating dashes and X as check digit"
         eq? valid? '("359821507X") #t)
 
-    (test-success "12. isbn without check digit and dashes"
+    (test-success "12. ISBN without check digit and dashes"
         eq? valid? '("359821507") #f)
 
-    (test-success "13. too long isbn and no dashes"
+    (test-success "13. too long ISBN and no dashes"
         eq? valid? '("3598215078X") #f)
 
-    (test-success "14. too short isbn"
+    (test-success "14. too short ISBN"
         eq? valid? '("00") #f)
 
-    (test-success "15. isbn without check digit"
+    (test-success "15. ISBN without check digit"
         eq? valid? '("3-598-21507") #f)
 
     (test-success "16. check digit of X should not be used for 0"
         eq? valid? '("3-598-21515-X") #f)
 
-    (test-success "17. empty isbn"
+    (test-success "17. empty ISBN"
         eq? valid? '("") #f)
 
     (test-success "18. input is 9 characters"
@@ -66,7 +66,7 @@
     (test-success "20. invalid characters are not ignored before checking length"
         eq? valid? '("3598P215088") #f)
 
-    (test-success "21. input is too long but contains a valid isbn"
+    (test-success "21. input is too long but contains a valid ISBN"
         eq? valid? '("98245726788") #f)
 
     ))

@@ -1,6 +1,6 @@
 ; These tests are auto-generated with test data from:
 ; https://github.com/exercism/problem-specifications/blob/main/exercises/line-up/canonical-data.json
-; File last updated on 2026-10-13T08:11:10+00:00
+; File last updated on 2026-12-22T04:19:17+00:00
 
 (load "test-util.ss")
 
@@ -60,13 +60,13 @@
     (test-success "18. format exceptional ordinal numeral 62"
         string=? format-message '("Nayra" 62)
         "Nayra, you are the 62nd customer we serve today. Thank you!")
-    (test-success "19. format non-exceptional ordinal numeral 72 ending in nd even though it is a multiple of 12"
+    (test-success "19. format exceptional ordinal numeral 72 ending in nd even though it is a multiple of 12"
         string=? format-message '("Ugo" 72)
         "Ugo, you are the 72nd customer we serve today. Thank you!")
     (test-success "20. format exceptional ordinal numeral 91 ending in st even though it is a multiple of 13"
         string=? format-message '("Boris" 91)
         "Boris, you are the 91st customer we serve today. Thank you!")
-    (test-success "21. format exceptional ordinal numeral 100"
+    (test-success "21. format non-exceptional ordinal numeral 100"
         string=? format-message '("John" 100)
         "John, you are the 100th customer we serve today. Thank you!")
     (test-success "22. format exceptional ordinal numeral 101"
