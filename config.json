@@ -376,15 +376,6 @@
         ]
       },
       {
-        "slug": "robot-name",
-        "name": "Robot Name",
-        "uuid": "62a5a71c-a9eb-416b-809c-c862a4828e8b",
-        "practices": [],
-        "prerequisites": [],
-        "difficulty": 1,
-        "status": "deprecated"
-      },
-      {
         "slug": "acronym",
         "name": "Acronym",
         "uuid": "72567f88-e651-4537-99dc-e53760ed2ff1",
@@ -1014,6 +1005,19 @@
         "uuid": "bdf916cf-995e-4121-b306-7dc1c52e28fe",
         "practices": [],
         "prerequisites": [],
+        "difficulty": 6
+      },
+      {
+        "slug": "robot-name",
+        "name": "Robot Name",
+        "uuid": "62a5a71c-a9eb-416b-809c-c862a4828e8b",
+        "practices": [
+          "records"
+        ],
+        "prerequisites": [
+          "records",
+          "hash-tables"
+        ],
         "difficulty": 6
       },
       {

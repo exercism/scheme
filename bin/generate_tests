@@ -39,6 +39,9 @@ def flatten_cases(cases: list[dict]) -> list[tuple[list[str], dict]]:
 def get_cases(specs: pathlib.Path, exercise: pathlib.Path) -> list[dict]:
     """Return flattened, filtered cases with additional metadata attached."""
     canonical_path = specs / "exercises" / exercise.name / "canonical-data.json"
+    if not canonical_path.exists():
+        # An exercise without canonical data only has track-specific cases.
+        return additional_cases(exercise)
     with open(canonical_path, "r", encoding="utf-8") as f:
         canonical = json.load(f)
     with open(exercise / ".meta" / "tests.toml", "rb") as f:
@@ -162,8 +165,11 @@ def generate(specs: pathlib.Path, exercise: pathlib.Path) -> None:
         case["expected"] = bool_to_str(case["expected"])
 
     timestamp = datetime.datetime.now(tz=datetime.UTC).replace(microsecond=0).isoformat()
+    source = f"https://github.com/exercism/problem-specifications/blob/main/exercises/{exercise.name}/canonical-data.json"
+    if not (specs / "exercises" / exercise.name / "canonical-data.json").exists():
+        source = ".meta/additional-test-cases.json"
     header = f"""; These tests are auto-generated with test data from:
-; https://github.com/exercism/problem-specifications/blob/main/exercises/{exercise.name}/canonical-data.json
+; {source}
 ; File last updated on {timestamp}"""
     data = {
         "cases": cases,

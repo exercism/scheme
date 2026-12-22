@@ -1,38 +1,41 @@
-(define-module (robot)
-  #:export (build-robot
-            robot-name
-            reset-name)
-  #:autoload (srfi srfi-1) (iota))
+(import (rnrs))
 
-(define random-alpha-char
-  (lambda ()
-    (list-ref (map integer->char (iota 26 65)) (random 26))))
+(define-record-type manufactured-robot
+  (fields (mutable name)))
 
-(define random-digit-char
-  (lambda ()
-    (list-ref (map integer->char (iota 10 48)) (random 10))))
+(define (make-robot)
+  (make-manufactured-robot #f))
 
-(define gen-name
-  (lambda ()
-    (string
-     (random-alpha-char)
-     (random-alpha-char)
-     (random-digit-char)
-     (random-digit-char)
-     (random-digit-char))))
+(define (random-letter)
+  (integer->char (+ 65 (random 26))))
 
-(define build-robot
-  (lambda ()
-    (let ((robot (make-hash-table 2)))
-      (hashq-set! robot 'name  (gen-name))
-      robot)))
+(define (random-digit)
+  (integer->char (+ 48 (random 10))))
 
+(define (random-name)
+  (list->string (list
+    (random-letter)
+    (random-letter)
+    (random-digit)
+    (random-digit)
+    (random-digit))))
 
+(define robot-names (make-hashtable equal-hash equal?))
 
-(define robot-name
-  (lambda (robot)
-    (hashq-ref robot 'name)))
+(define (unique-name)
+  (let ((name (random-name)))
+    (cond
+      ((hashtable-contains? robot-names name)
+        (unique-name))
+      (else
+        (hashtable-set! robot-names name #t)
+        name))))
 
-(define reset-name
-  (lambda (robot)
-    (set! robot (hashq-set! robot 'name (gen-name)))))
+(define (robot-name robot)
+  (or (manufactured-robot-name robot)
+    (let ((name (unique-name)))
+      (manufactured-robot-name-set! robot name)
+      name)))
+
+(define (reset-robot! robot)
+  (manufactured-robot-name-set! robot #f))
