@@ -1,6 +1,6 @@
 ; These tests are auto-generated with test data from:
 ; https://github.com/exercism/problem-specifications/blob/main/exercises/protein-translation/canonical-data.json
-; File last updated on 2026-10-17T03:10:59+00:00
+; File last updated on 2026-12-22T04:19:17+00:00
 
 (load "test-util.ss")
 
@@ -87,7 +87,7 @@
     (test-success "27. Sequence of two non-STOP codons does not translate to a STOP codon"
         equal? proteins '("AUGAUG")
         '(methionine methionine))
-    (test-error "28. Unknown amino acids, not part of a codon, can't translate"
+    (test-error "28. Unknown nucleotides, not part of a codon, can't translate"
         proteins '("XYZ"))
     (test-error "29. Incomplete RNA sequence can't translate"
         proteins '("AUGU"))
