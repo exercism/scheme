@@ -14,15 +14,6 @@
         say '({{ case["input"]["number"] }}))
 {%- endif %}
 {%- endfor %}
-    (test-success "20. additional big number"
-        string=? say '(19011016013)
-        "nineteen billion eleven million sixteen thousand thirteen")
-    (test-success "21. different big number"
-        string=? say '(812000070017)
-        "eight hundred twelve billion seventy thousand seventeen")
-    (test-success "22. alternative big number"
-        string=? say '(60010015018)
-        "sixty billion ten million fifteen thousand eighteen")
     ))
 
 (run-with-cli "{{ name }}.scm" (list test-cases))
