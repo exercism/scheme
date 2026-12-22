@@ -5,9 +5,9 @@
 (define test-cases
   `(
 {%- for case in cases %}
-    (test-success "{{ loop.index }}. {{ case["description"] }}"
+    (test-success "{{ loop.index }}. {{ case.description }}"
       {# need to handle backslashes in "20. complex latex expression" -#}
-        eq? balanced? '("{{ case["input"]["value"] | replace("\\", "\\\\") }}") {{ case["expected"] }})
+        eq? balanced? '("{{ case.given | replace("\\", "\\\\") }}") {{ case.expected | datum }})
 {% endfor %}    ))
 
 (run-with-cli "{{ name }}.scm" (list test-cases))

@@ -5,8 +5,8 @@
 (define test-cases
   `(
 {%- for case in cases %}
-    (test-success "{{ loop.index }}. {{ case["description"] }}"
-        eq? valid? '("{{ case["input"]["isbn"] }}") {{ case["expected"] }})
+    (test-success "{{ loop.index }}. {{ case.description }}"
+        eq? valid? '("{{ case.given }}") {{ case.expected | datum }})
 {% endfor %}
     ))
 

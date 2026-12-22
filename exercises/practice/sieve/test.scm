@@ -1,6 +1,6 @@
 ; These tests are auto-generated with test data from:
 ; https://github.com/exercism/problem-specifications/blob/main/exercises/sieve/canonical-data.json
-; File last updated on 2026-10-21T17:49:49+00:00
+; File last updated on 2026-12-22T05:11:59+00:00
 
 (load "test-util.ss")
 
@@ -29,6 +29,7 @@
 
     (test-success "8. 78498 primes below 1000000"
         (lambda (result n) (= n (length result))) sieve '(1000000) 78498)
+
     ))
 
 (run-with-cli "sieve.scm" (list test-cases))

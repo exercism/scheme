@@ -12,6 +12,7 @@
     (test-success "{{ loop.index }}. {{ case["description"] }}"
         equal? sieve '({{ case["input"]["limit"] }}) '{{ case["expected"] | format_list }})
 {%- endif %}
-{% endfor %}    ))
+{% endfor %}
+    ))
 
 (run-with-cli "{{ name }}.scm" (list test-cases))

@@ -20,7 +20,7 @@ scalene
   `(
 {%- for case in cases %}
 {%- set sides = case["input"]["sides"] %}
-{%- if case["expected"] == "#f" and invalid_triangle(sides) == "True" %}
+{%- if case["expected"] is false and invalid_triangle(sides) == "True" %}
     (test-error "{{ loop.index }}. {{ case["property"] }}: {{ case["description"] }}"
         triangle '({{ sides | join(" ") }}))
 {%- else %}
