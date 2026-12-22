@@ -63,14 +63,20 @@ def update_test_case(case: dict, groups: list[str]) -> None:
 
 def raw_cases(specs: pathlib.Path, exercise: pathlib.Path) -> list[dict]:
     """Return raw data for test cases."""
+    case_data = []
+
     canonical_path = specs / "exercises" / exercise.name / "canonical-data.json"
-    with open(canonical_path, "r", encoding="utf-8") as f:
-        case_data = json.load(f)["cases"]
+    if canonical_path.exists():
+        with open(canonical_path, "r", encoding="utf-8") as f:
+            case_data = json.load(f)["cases"]
 
     additional_path = exercise / ".meta" / "additional-test-cases.json"
     if additional_path.exists():
         with open(additional_path, "r", encoding="utf-8") as f:
             case_data += json.load(f)
+
+    if not case_data:
+        raise LookupError(f"No test data found for {exercise.name}!")
 
     return case_data
 
