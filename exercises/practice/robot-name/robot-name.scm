@@ -1,5 +1,10 @@
-(define-module (robot)
-  #:export (build-robot
-            robot-name
-            reset-name)
-  #:autoload (srfi srfi-1) (iota))
+(import (rnrs))
+
+(define (make-robot)
+  'implement-me!)
+
+(define (robot-name robot)
+  'implement-me!)
+
+(define (reset-robot! robot)
+  'implement-me!)

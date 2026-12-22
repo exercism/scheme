@@ -1,6 +1,7 @@
 {
   "authors": [
-    "canweriotnow"
+    "canweriotnow",
+    "keiravillekode"
   ],
   "contributors": [
     "cyborgsphinx",
@@ -13,7 +14,8 @@
       "robot-name.scm"
     ],
     "test": [
-      "test.scm"
+      "test.scm",
+      "test-util.ss"
     ],
     "example": [
       ".meta/example.scm"

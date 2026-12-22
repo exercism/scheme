@@ -1,0 +1,112 @@
+{{ header }}
+
+(load "test-util.ss")
+
+;; Two uppercase letters, then three digits.
+(define (well-formed? name)
+  (and (string? name)
+       (= 5 (string-length name))
+       (char<=? #\A (string-ref name 0) #\Z)
+       (char<=? #\A (string-ref name 1) #\Z)
+       (char<=? #\0 (string-ref name 2) #\9)
+       (char<=? #\0 (string-ref name 3) #\9)
+       (char<=? #\0 (string-ref name 4) #\9)))
+
+(define (name-of-new-robot)
+  (robot-name (make-robot)))
+
+(define (name-after-reset)
+  (let ([robot (make-robot)])
+    (robot-name robot)
+    (reset-robot! robot)
+    (robot-name robot)))
+
+(define (keeps-name?)
+  (let ([robot (make-robot)])
+    (string=? (robot-name robot) (robot-name robot))))
+
+(define (different-robots-differ?)
+  (not (string=? (name-of-new-robot) (name-of-new-robot))))
+
+(define (reset-changes-name?)
+  (let* ([robot (make-robot)]
+         [before (robot-name robot)])
+    (reset-robot! robot)
+    (not (string=? before (robot-name robot)))))
+
+(define (reset-leaves-other-alone?)
+  (let* ([robot (make-robot)]
+         [other (make-robot)]
+         [before (robot-name other)])
+    (robot-name robot)
+    (reset-robot! robot)
+    (string=? before (robot-name other))))
+
+;; How many different names `next-name` gives when called `count` times.
+(define (count-different-names next-name count)
+  (let ([names (make-hashtable string-hash string=?)])
+    (do ([i 0 (+ i 1)])
+        ((= i count) (hashtable-size names))
+      (hashtable-set! names (next-name) #t))))
+
+;; The first badly formed name among those of `count` new robots, or #f.
+;; A name is seldom badly formed if only one letter or digit in the range
+;; is wrong, so many names are checked.
+(define (first-malformed-name count)
+  (and (> count 0)
+       (let ([name (name-of-new-robot)])
+         (if (well-formed? name)
+             (first-malformed-name (- count 1))
+             name))))
+
+;; How many different characters appear in `count` names: 26 letters and
+;; 10 digits, if none is left out.
+(define (count-characters-of-names count)
+  (let ([characters (make-eqv-hashtable)])
+    (do ([i 0 (+ i 1)])
+        ((= i count) (hashtable-size characters))
+      (for-each (lambda (c) (hashtable-set! characters c #t))
+                (string->list (name-of-new-robot))))))
+
+;; With 676,000 names to choose from, five thousand chosen at random
+;; would almost certainly include a repeat.
+(define (count-names-of-new-robots count)
+  (count-different-names name-of-new-robot count))
+
+;; The names of one robot: its first, and one more after each reset.
+(define (count-names-of-reset-robot count)
+  (let ([robot (make-robot)])
+    (count-different-names
+     (lambda ()
+       (let ([name (robot-name robot)])
+         (reset-robot! robot)
+         name))
+     (+ count 1))))
+
+(define test-cases
+  `(
+{%- for case in cases %}
+{%- set procedure = {
+  "resetName": "name-after-reset",
+  "sameName": "keeps-name?",
+  "differentRobots": "different-robots-differ?",
+  "resetChangesName": "reset-changes-name?",
+  "resetOther": "reset-leaves-other-alone?",
+  "manyNames": "first-malformed-name",
+  "manyCharacters": "count-characters-of-names",
+  "manyRobots": "count-names-of-new-robots",
+  "manyResets": "count-names-of-reset-robot",
+}[case["property"]] %}
+{%- if case["property"] == "manyNames" %}
+    (test-success "{{ loop.index }}. {{ case["description"] }}"
+        (lambda (malformed expected) (not malformed)) {{ procedure }} '({{ case["input"]["count"] }}) "{{ case["expected"] }}")
+{%- elif case["property"] == "resetName" %}
+    (test-success "{{ loop.index }}. {{ case["description"] }}"
+        (lambda (name expected) (well-formed? name)) {{ procedure }} '() "{{ case["expected"] }}")
+{%- else %}
+    (test-success "{{ loop.index }}. {{ case["description"] }}"
+        equal? {{ procedure }} '({{ case["input"].values() | join(" ") }}) {{ case["expected"] }})
+{%- endif %}
+{% endfor %}    ))
+
+(run-with-cli "{{ name }}.scm" (list test-cases))

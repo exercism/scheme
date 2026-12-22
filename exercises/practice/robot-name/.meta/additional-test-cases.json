@@ -1,0 +1,64 @@
+[
+  {
+    "description": "five thousand robots all have names of two uppercase letters then three digits",
+    "property": "manyNames",
+    "input": {
+      "count": 5000
+    },
+    "expected": "two uppercase letters then three digits"
+  },
+  {
+    "description": "a robot keeps its name",
+    "property": "sameName",
+    "input": {},
+    "expected": true
+  },
+  {
+    "description": "two robots have different names",
+    "property": "differentRobots",
+    "input": {},
+    "expected": true
+  },
+  {
+    "description": "a reset robot has a well formed name",
+    "property": "resetName",
+    "input": {},
+    "expected": "two uppercase letters then three digits"
+  },
+  {
+    "description": "a reset robot has a new name",
+    "property": "resetChangesName",
+    "input": {},
+    "expected": true
+  },
+  {
+    "description": "resetting one robot leaves another alone",
+    "property": "resetOther",
+    "input": {},
+    "expected": true
+  },
+  {
+    "description": "five thousand names use every letter and every digit",
+    "property": "manyCharacters",
+    "input": {
+      "count": 5000
+    },
+    "expected": 36
+  },
+  {
+    "description": "five thousand robots all have different names",
+    "property": "manyRobots",
+    "input": {
+      "count": 5000
+    },
+    "expected": 5000
+  },
+  {
+    "description": "a robot reset five thousand times never repeats a name",
+    "property": "manyResets",
+    "input": {
+      "count": 5000
+    },
+    "expected": 5001
+  }
+]
