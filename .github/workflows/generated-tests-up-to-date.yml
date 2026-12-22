@@ -1,0 +1,59 @@
+name: Update generated tests
+
+on:
+  workflow_dispatch:
+  schedule:
+    # Runs at 00:00 UTC on the 7th and 21st of every month
+    - cron: '0 0 7,21 * *'
+
+jobs:
+  Update:
+    if: github.repository_owner == 'exercism'
+    runs-on: ubuntu-26.04
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+
+      - name: Checkout problem specs
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          repository: exercism/problem-specifications
+          ref: main
+          path: problem-specifications
+
+      - name: Set up Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: '3.14'
+
+      - name: Install dependencies
+        run: |
+          pip install jinja2
+
+      - name: Run the generator
+        run: |
+          python bin/generate_tests --problem-specifications problem-specifications
+
+      - name: Set git author to GitHub Actions bot
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+      - name: Create pull request if changes
+        uses: peter-evans/create-pull-request@197560e40247a4a511e4a792e6dbcfbcabd37b03
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          commit-message: "🤖 Regenerate the test files"
+          committer: "github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>"
+          author: "github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>"
+          title: "🤖 Regenerate the test files"
+          body: |
+            This PR was generated automatically by a scheduled workflow.
+
+            It runs the test generator and updates them to the latest version of the problem specifications.
+
+            Please review and merge if everything looks good!
+          branch: regenerate_tests
+          add-paths: exercises/**
+          delete-branch: true
