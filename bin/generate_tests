@@ -18,7 +18,7 @@ def update_test_case(case: dict, groups: list[str]) -> None:
 
 def additional_cases(exercise: pathlib.Path) -> list[dict]:
     """Return the track-specific cases of an exercise, if it has any."""
-    path = exercise / ".meta" / "additional_tests.json"
+    path = exercise / ".meta" / "additional-test-cases.json"
     if not path.exists():
         return []
     with open(path, "r", encoding="utf-8") as f:
