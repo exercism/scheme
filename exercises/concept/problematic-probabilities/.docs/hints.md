@@ -17,14 +17,16 @@
 
 ## 3. Check the mean of the probabilities
 
-- `apply` calls a procedure with the elements of a list as its arguments.
+- `apply` with `+`, or `fold-left`, adds the numbers from left to right.
 - A small helper procedure for the mean avoids writing it out twice.
 - `let` can name the two means, so that each is worked out once.
 - Compare with `=`, after converting the exact mean with `inexact`.
+- If only some of the tests fail, check the order of your additions: a recursive procedure that adds the first number to the sum of the rest works from right to left.
 
 ## 4. Check the probability of independent events
 
 - This is like task 3, with a product in place of a mean.
+- The order matters here too: multiply from left to right.
 
 ## 5. Recover a simple fraction
 

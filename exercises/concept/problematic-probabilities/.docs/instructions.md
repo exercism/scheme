@@ -13,6 +13,16 @@ There were two kinds of study:
 
 The senior researchers ask you to write procedures that show whether using floats has caused rounding errors, and give the exact result when it has.
 
+With floats, the order of the calculation matters, because each step can round its result:
+
+```scheme
+(+ (+ 0.1 0.2) 0.3)  ; => 0.6000000000000001
+(+ 0.1 (+ 0.2 0.3))  ; => 0.6
+```
+
+The junior researchers always worked through their lists from left to right, so your float calculations must do the same.
+With exact fractions, the order makes no difference.
+
 ## 1. Give the ratio of successes to trials
 
 Define the `success-ratios` procedure, which takes two lists of the same length, `successes` and `trials`.
@@ -38,7 +48,7 @@ It returns the same ratios as task 1, but as floating-point numbers, as the juni
 Define the `check-mean` procedure, which takes the same two lists.
 
 Find the mean of the exact ratios from task 1, and the mean of the floats from task 2.
-For each, add up the numbers, then divide by how many there are.
+For each, add up the numbers from left to right, then divide the sum by how many there are.
 
 Then convert the exact mean to a float, and compare it with the mean of the floats.
 
@@ -54,7 +64,7 @@ Then convert the exact mean to a float, and compare it with the mean of the floa
 
 Define the `check-probability` procedure, which takes the same two lists.
 
-Multiply together the exact ratios from task 1, and separately the floats from task 2.
+Multiply together the exact ratios from task 1, and separately the floats from task 2, working from left to right each time.
 Then convert the exact product to a float, and compare it with the product of the floats.
 
 - If they are equal, return `#t`.
