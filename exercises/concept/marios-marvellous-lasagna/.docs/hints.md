@@ -3,6 +3,7 @@
 ## General
 
 - The tests cannot see which form you used, but each task is designed for one of them: `let`, `let*` or internal `define`.
+- If you solve a task another way first, try it again with the suggested form, and compare which is easier to read.
 - Every result is an exact whole number, so keep to exact arithmetic: no decimal points.
 - The [R6RS section on binding constructs][ref-r6rs-let] describes `let` and `let*`.
 

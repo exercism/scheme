@@ -3,7 +3,9 @@
 You have been given a new cookbook for your birthday, and you want to find out whether its lasagna recipe is better than your current favorite.
 In this exercise you are going to write some code to help you cook the lasagna from the new cookbook.
 
-Each task asks you to use one of the ways of making local names, to keep the code simple and expressive.
+Each task suggests one of the ways of making local names, and says what it is good for.
+Other forms can give the same results, and the tests accept them.
+The aim is to practise each form, so that you can choose between them in your own code.
 
 ## 1. Work out how long until the lasagna is ready
 
@@ -15,6 +17,7 @@ Define the `remaining-time` procedure, which takes the number of layers, `layers
 It returns how many minutes are left: the preparation time plus the time in the oven, minus the minutes since you started.
 
 Use a `let` in its body, to name the time in the oven and the preparation time.
+The calculation is short enough to write without names, but then a reader has to guess what each number means.
 
 ```scheme
 (remaining-time 3 10)
@@ -29,6 +32,7 @@ The shop sells sauce only in whole jars of 400 grams, so there may be some sauce
 Define the `leftover-sauce` procedure, which takes the number of layers, `layers`, and returns how many grams of sauce will be left over.
 
 Use a `let*` in its body: first work out the grams of sauce needed, then the number of jars to buy.
+The grams of sauce are needed more than once, and a name saves you from repeating the calculation.
 
 ```scheme
 (leftover-sauce 3)
@@ -46,6 +50,7 @@ Define the `shopping-cost` procedure, which takes the number of layers, `layers`
 
 Both noodles and sauce come in packs of a fixed size, so the same calculation works for both.
 Use an internal `define` in the body of `shopping-cost` to make a helper procedure that works out how many packs of a given size are needed for a given amount.
+A top-level helper would work too, but only `shopping-cost` needs this one, so it is tidier to keep it inside.
 
 ```scheme
 (shopping-cost 3)
