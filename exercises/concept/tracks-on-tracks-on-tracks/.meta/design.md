@@ -10,7 +10,7 @@ Teach the `lists` concept: making lists, and the basic procedures to build them 
 - Add an element to the front of a list with `cons`, and know that the original list is unchanged.
 - Take a list apart with `car` and `cdr`.
 - Use `length`, `reverse` and `member`.
-- Know that `member` returns part of the list or `#f`, and use its result as the test of an `if`.
+- Know that `member` returns part of the list or `#f`, and turn that result into exactly `#t` or `#f`.
 
 ## Out of scope
 
@@ -26,7 +26,7 @@ Teach the `lists` concept: making lists, and the basic procedures to build them 
 
 ## Prerequisites
 
-- `conditionals`: `if`, for task 8, and through it `booleans`.
+- `conditionals`: `if` or `cond`, for task 8, and through it `booleans`: truth values, and `not`.
 - `numbers`, only to set the syllabus order: no task needs more than `basics` arithmetic.
 
 ## Notes for maintainers
@@ -35,3 +35,5 @@ Teach the `lists` concept: making lists, and the basic procedures to build them 
   Elm's "exciting list" task is left out, because it needs string comparison.
 - Each language is a string, used only as a value: no string procedures are needed.
 - Task 8 is tested with `eq?`, so `learning?` must return `#t` or `#f`, not the tail of the list that `member` returns.
+  `if`, `cond` and `(not (not ...))` are all good solutions.
+  The introduction and hints deliberately do not say how to convert the result, so that students work it out themselves.
