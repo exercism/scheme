@@ -136,10 +136,10 @@ The order matters: `(compose f g)` calls `g` first, then `f` on the result.
 The procedure returned by `make-adder` uses `n`, which is a parameter of `make-adder`, not of the `lambda`.
 When `make-adder` returns, its call is over, but the new procedure still has `n`.
 
-A procedure made by `lambda` keeps the bindings of the names it uses from where it was made.
-A procedure together with these bindings is called a [*closure*][wiki-closure].
+A procedure that remembers names from the place where it was made is called a [*closure*][wiki-closure].
+Each call to `make-adder` gets its own `n`, so each call makes a different procedure.
 
-This follows from the scope rules in the [Let concept][concept-let]: a name refers to the binding that encloses it in the code.
+Closures follow from the scope rules in the [Let concept][concept-let]: a name refers to the binding that encloses it in the code.
 That stays true wherever the procedure is later called.
 
 ```scheme

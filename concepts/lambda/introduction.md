@@ -55,9 +55,8 @@ A procedure can also return a procedure made by `lambda`:
 The procedure returned by `make-adder` uses `n`, which is a parameter of `make-adder`, not of the `lambda`.
 Even after `make-adder` has returned, the new procedure still has the `n` it was made with.
 
-A procedure made by `lambda` keeps the bindings of the names it uses from where it was made.
-A procedure together with these bindings is called a *closure*.
-So each call to `make-adder` returns a different procedure:
+A procedure that remembers names from the place where it was made is called a *closure*.
+Each call to `make-adder` gets its own `n`, so each call makes a different procedure:
 
 ```scheme
 (define add1 (make-adder 1))
