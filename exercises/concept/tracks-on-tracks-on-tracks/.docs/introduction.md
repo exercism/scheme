@@ -74,4 +74,4 @@ If it finds it, it returns the rest of the list, starting at that value; otherwi
 ```
 
 A non-empty list counts as true, so the result of `member` can be used directly as a test in `if` or `cond`.
-To return exactly `#t` or `#f`, use `member` as the test of an `if`.
+It is still a list, though, and not the value `#t`.

@@ -40,7 +40,10 @@
 ## 8. Check whether you are learning a language
 
 - One procedure looks for a value in a list.
-- It returns part of the list rather than `#t`, so use it as the test of an `if` to return exactly `#t` or `#f`.
+- Compare what it returns, when it finds the value and when it does not, with what `learning?` must return.
+- The [Booleans concept][concept-booleans] explains which values count as true.
+- There is more than one good way to finish this task, using what you have learned in earlier concepts.
 
+[concept-booleans]: https://exercism.org/tracks/scheme/concepts/booleans
 [ref-r6rs-pairs-lists]: https://www.r6rs.org/final/html/r6rs/r6rs-Z-H-14.html#node_sec_11.9
 [ref-r6rs-list-utilities]: https://www.r6rs.org/final/html/r6rs-lib/r6rs-lib-Z-H-4.html#node_chap_3
